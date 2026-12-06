@@ -1,0 +1,3266 @@
+{
+  "source": "https://usdbee.com",
+  "license": "CC BY 4.0 — 转载或引用请注明来源 USDBee（https://usdbee.com）",
+  "updated": "2026-12-06",
+  "note": "资料来自各发卡方官网、条款和帮助中心；官网没有写明的字段为空。community 是用户公开帖子的个人经历，未经核实。",
+  "cards": [
+    {
+      "slug": "bochk",
+      "url": "https://usdbee.com/zh/cards/bochk",
+      "status_label": "可申请",
+      "draft": false,
+      "name": "中银香港（中国银行（香港））储蓄账户 + 中银卡",
+      "issuer": "中国银行（香港）有限公司",
+      "sponsor": "",
+      "region": "香港",
+      "type": "hk-bank",
+      "networks": [],
+      "forms": [],
+      "currencies": [],
+      "status": "open",
+      "status_note": "",
+      "restriction": "",
+      "risk": "low",
+      "rating": 0,
+      "summary": "香港三家发钞行之一。官网写明持内地身份证的访港旅客，人在香港时可以用中银香港手机 App 开户，开立港元储蓄账户、外汇宝账户和中银卡；投资账户要到分行办理。",
+      "highlights": [
+        "App 开户接受内地身份证",
+        "跨境支付通参与行",
+        "存款保障"
+      ],
+      "uses": [
+        {
+          "id": "hold",
+          "why": "持牌发钞银行，可开港元储蓄和外汇宝账户，合资格存款受香港存款保障计划保障。"
+        }
+      ],
+      "issuer_says": null,
+      "community": null,
+      "website": "https://www.bochk.com/dam/more/accountopening/sc.html",
+      "kyc": {
+        "mainland_passport": "unknown",
+        "mainland_id": "yes",
+        "address_proof": "no",
+        "remote": "no",
+        "duration": "官网：服务时间内提交一般可实时开户，3 个工作天内完成内部审阅后启用中银卡",
+        "note": "官网列出的 App 开户条件（中华人民共和国居民身份证持有人）：年满 18 岁、身处香港、全新客户；身份证和往来港澳通行证从申请日起至少还有 30 天有效期；持有国家移民管理局「出入境纪录」电子档（最近 7 日内发出）；能提供内地手机号码和地址、电邮和税务居民编号。不符合条件或 App 未能完成的，要到分行办理。投资账户须亲临分行。"
+      },
+      "fees": {
+        "open": "",
+        "annual": "本站这次只核对了开户条件，费用见官网收费表",
+        "topup": "",
+        "fx": "",
+        "atm": "",
+        "decline": "",
+        "note": "官网：开户后可先用「小额转账」，每天上限港币 1 万元；3 个工作天内审阅完成后，第三者转账每天上限提升至港币 6 万元。"
+      },
+      "topup": [
+        "fps",
+        "bank",
+        "cn-remit"
+      ],
+      "merchants": {},
+      "pros": [
+        "官网明确接受内地身份证在港用 App 开户",
+        "跨境支付通参与行，内地可以直接转账进来"
+      ],
+      "cons": [
+        "开户时必须人在香港，出入境纪录要 7 日内发出",
+        "内地身份开立投资账户要到分行"
+      ],
+      "notes": [
+        "据星岛头条 2026 年 5 月底的记者实测，中银香港分行一度暂不受理内地访客开立带投资功能的户口，储蓄户口仍可申请。",
+        "以上开户条件来自中银香港官网，我们还没有亲自开户验证。"
+      ],
+      "sources": [
+        {
+          "title": "中银香港：手机开户（开户条件与常见问题）",
+          "url": "https://www.bochk.com/dam/more/accountopening/sc.html"
+        },
+        {
+          "title": "香港金管局：跨境支付通参与机构",
+          "url": "https://www.hkma.gov.hk/gb_chi/smart-consumers/payment-connect/"
+        },
+        {
+          "title": "星岛头条：记者实测各大行内地客开户（2026-05）",
+          "url": "https://www.stheadline.com/realtime-finance/3577017/"
+        }
+      ],
+      "claims": [
+        {
+          "claim": "中银香港暂不接受内地访客开户",
+          "where": "星岛头条记者实测报道",
+          "url": "https://www.stheadline.com/realtime-finance/3577017/",
+          "verdict": "partial",
+          "official": "官网手机开户页写明持内地身份证、身处香港的访港旅客可以用 App 开立储蓄账户；内地身份开立投资账户要到分行办理。"
+        }
+      ],
+      "image": null,
+      "verified_at": "2026-12-06"
+    },
+    {
+      "slug": "dukascopy-bank",
+      "url": "https://usdbee.com/zh/cards/dukascopy-bank",
+      "status_label": "可申请",
+      "draft": false,
+      "name": "杜高斯贝银行 Dukascopy Bank 多币种账户 + 借记卡",
+      "issuer": "Dukascopy Bank SA（瑞士，受 FINMA 监管）",
+      "sponsor": "",
+      "region": "瑞士",
+      "type": "overseas-bank",
+      "networks": [
+        "visa",
+        "mastercard",
+        "unionpay"
+      ],
+      "forms": [
+        "physical",
+        "virtual"
+      ],
+      "currencies": [
+        "USD",
+        "EUR",
+        "CHF",
+        "GBP",
+        "CNH",
+        "HKD"
+      ],
+      "status": "open",
+      "status_note": "",
+      "restriction": "",
+      "risk": "low",
+      "rating": 0,
+      "summary": "瑞士持牌银行的线上多币种账户，视频认证远程开户，不用去瑞士。官网的不支持国家名单里没有中国，最近在 X 上被不少人当作 U 卡的替代方案讨论。",
+      "highlights": [
+        "瑞士持牌银行",
+        "视频远程开户",
+        "20 多种货币"
+      ],
+      "uses": [
+        {
+          "id": "hold",
+          "why": "支持人民币离岸（CNH）在内的 20 多种货币，存款受瑞士存款保障，最高 10 万瑞郎。"
+        },
+        {
+          "id": "receive",
+          "why": "可以接收 SWIFT 国际汇款，换汇按银行间汇率加价差和交易量费。"
+        }
+      ],
+      "issuer_says": null,
+      "community": null,
+      "website": "https://www.dukascopy.bank/",
+      "kyc": {
+        "mainland_passport": "yes",
+        "mainland_id": "partial",
+        "address_proof": "unknown",
+        "remote": "yes",
+        "duration": "官网首页称一般 24 小时内完成审核，常见问题里写的是通常需要几个工作日",
+        "note": "官网写明除名单所列国家或地区的居民外，全球都可以开户；名单里有美国、俄罗斯、日本等，没有中国。开户要用带机读区（MRZ）和防伪特征的护照或身份证，并和银行员工进行简短的视频通话，可以申请中文。证件没有机读区的，可以把经过认证的复印件邮寄到日内瓦总部。"
+      },
+      "fees": {
+        "open": "开户、维护、销户免费；部分客户开户时可能需要先存入 40 欧元",
+        "annual": "持有少于 5 个 DUK+ 的账户每月收 1 欧元（零余额账户免收）；借记卡月费一般 2 瑞郎",
+        "topup": "SWIFT 美元汇出 19 美元（SHA）或 35 美元（OUR）；欧元非 SEPA 汇出 20 欧元",
+        "fx": "换汇按零售汇率（银行间汇率加 0.5% 价差）再加交易量费：1 万美元以内 1%，超过 1 万美元 0.5%；借记卡外币消费加价 0%–2%，视卡种而定",
+        "atm": "多数卡种 ATM 取现每笔 2 瑞郎；Swiss Bankers 卡瑞士境外取现 2%（最低 7.5 瑞郎）",
+        "decline": "",
+        "note": "能申请哪种借记卡要登录账户后才能看到，官网没有公开说明中国大陆居民可以选哪一种。欧盟、申根区和英国以外的客户从账户转入借记卡最多收 1%。"
+      },
+      "topup": [
+        "swift",
+        "bank"
+      ],
+      "merchants": {},
+      "pros": [
+        "瑞士持牌银行，存款受保障（最高 10 万瑞郎）",
+        "视频认证远程开户，可以用中文",
+        "支持人民币离岸（CNH）在内的 20 多种货币"
+      ],
+      "cons": [
+        "换汇和汇款费用比香港数字银行高",
+        "能申请的借记卡种类要开户后才知道",
+        "账户里的钱从内地汇入汇出，要遵守外汇管理规定"
+      ],
+      "notes": [
+        "X 上有用户把它当作「U 卡行不通之后」的替代方案，介绍用中国护照在线开户。以上内容来自 Dukascopy Bank 官网的公开资料，我们还没有亲自开户验证。"
+      ],
+      "sources": [
+        {
+          "title": "Dukascopy Bank 常见问题（支持国家、开户证件、视频认证）",
+          "url": "https://www.dukascopy.bank/faq/"
+        },
+        {
+          "title": "Dukascopy Bank 收费表",
+          "url": "https://www.dukascopy.bank/fees/"
+        },
+        {
+          "title": "Dukascopy Bank 借记卡",
+          "url": "https://www.dukascopy.bank/services/cards/"
+        },
+        {
+          "title": "Dukascopy Bank 官网首页",
+          "url": "https://www.dukascopy.bank/"
+        }
+      ],
+      "claims": [
+        {
+          "claim": "用中国护照就能在线开杜高斯贝瑞士银行账户",
+          "where": "X 上的开户教程",
+          "url": "https://x.com/zynqorw/article/2063230074539946039",
+          "verdict": "true",
+          "official": "官网不支持国家名单里没有中国；开户用带机读区的护照或身份证，再加视频认证，可以申请中文。"
+        }
+      ],
+      "image": null,
+      "verified_at": "2026-11-30"
+    },
+    {
+      "slug": "elebank",
+      "url": "https://usdbee.com/zh/cards/elebank",
+      "status_label": "可申请",
+      "draft": false,
+      "name": "大象银行 EleBank（原天星银行 Airstar）",
+      "issuer": "大象银行（香港持牌数字银行，银行代码 395）",
+      "sponsor": "",
+      "region": "香港",
+      "type": "hk-bank",
+      "networks": [
+        "visa"
+      ],
+      "forms": [],
+      "currencies": [],
+      "status": "open",
+      "status_note": "",
+      "restriction": "",
+      "risk": "low",
+      "rating": 0,
+      "summary": "香港持牌数字银行，原名天星银行，2026 年改名大象银行。官网写明无账户管理费、无最低存款，手机最快 5 分钟开户；提供 Visa 白金卡和 11 种货币账户。访港旅客开户时需要人在香港。",
+      "highlights": [
+        "无账户管理费",
+        "无最低存款",
+        "Visa 白金卡",
+        "11 种货币"
+      ],
+      "uses": [
+        {
+          "id": "travel",
+          "why": "11 种货币账户，配 Visa 白金卡。"
+        },
+        {
+          "id": "subscribe",
+          "why": "无账户管理费、无最低存款，适合放少量余额做订阅扣款。"
+        },
+        {
+          "id": "hold",
+          "why": "香港持牌数字银行，11 种货币账户。"
+        }
+      ],
+      "issuer_says": null,
+      "community": [
+        {
+          "outcome": "other",
+          "region": "mainland",
+          "date": "2026-10-01",
+          "summary": "用户称申请大象银行时被要求提供 10 万境外资产证明，他在大新银行 App 里找不到可下载的资产证明，最后没有办成。官网写的是无最低存款，两者不一致。",
+          "where": "NodeSeek 论坛",
+          "url": "https://www.nodeseek.com/post-959150-1",
+          "promo": true
+        }
+      ],
+      "website": "https://www.elebank.com/",
+      "kyc": {
+        "mainland_passport": "unknown",
+        "mainland_id": "unknown",
+        "address_proof": "unknown",
+        "remote": "no",
+        "duration": "官网：手机开户最快 5 分钟",
+        "note": "App 介绍写明为香港居民和访港旅客提供服务，访港旅客申请开户时需要身处香港。官网没有列出内地访客需要哪些证件；开户攻略称要在 App 里扫描港澳通行证和身份证、完成人脸识别并上传在港证明，我们还没有亲自验证。"
+      },
+      "fees": {
+        "open": "",
+        "annual": "无账户管理费，无最低存款要求",
+        "topup": "",
+        "fx": "",
+        "atm": "",
+        "decline": "",
+        "note": ""
+      },
+      "topup": [
+        "fps",
+        "bank"
+      ],
+      "merchants": {},
+      "pros": [
+        "香港持牌数字银行",
+        "无账户管理费、无最低存款",
+        "Visa 白金卡，11 种货币账户"
+      ],
+      "cons": [
+        "开户时必须人在香港",
+        "官网没有列出内地访客的证件要求"
+      ],
+      "notes": [
+        "App Store 介绍写明改名只是品牌更新，原天星银行客户的账户、资产和服务不受影响。",
+        "以上内容来自大象银行官网和 App Store 介绍，我们还没有亲自开户验证。"
+      ],
+      "sources": [
+        {
+          "title": "大象银行官网",
+          "url": "https://www.elebank.com/"
+        },
+        {
+          "title": "App Store：大象银行 EleBank（原天星银行）App 介绍",
+          "url": "https://apps.apple.com/us/app/elebank-hk-digital-bank/id1488056130"
+        },
+        {
+          "title": "大象银行开户教程（第三方）",
+          "url": "https://invest-nav.com/tutorials/hk-banks/text/airstar-bank-account/"
+        }
+      ],
+      "claims": null,
+      "image": null,
+      "verified_at": "2026-11-30"
+    },
+    {
+      "slug": "hang-seng",
+      "url": "https://usdbee.com/zh/cards/hang-seng",
+      "status_label": "可申请",
+      "draft": false,
+      "name": "恒生银行（香港）个人账户",
+      "issuer": "恒生银行有限公司（汇丰集团成员）",
+      "sponsor": "",
+      "region": "香港",
+      "type": "hk-bank",
+      "networks": [],
+      "forms": [],
+      "currencies": [],
+      "status": "open",
+      "status_note": "",
+      "restriction": "",
+      "risk": "low",
+      "rating": 0,
+      "summary": "香港本地老牌银行，汇丰集团成员。官网开户文件清单写明，内地居民人在香港时可以用恒生 Mobile App 开户，也可以到香港分行或内地指定分行办理。",
+      "highlights": [
+        "App 开户接受内地居民",
+        "可在内地指定分行办理",
+        "跨境支付通参与行",
+        "存款保障"
+      ],
+      "uses": [
+        {
+          "id": "hold",
+          "why": "持牌银行，合资格存款受香港存款保障计划保障；开立附有投资成分的户口要提供住址证明。"
+        }
+      ],
+      "issuer_says": null,
+      "community": null,
+      "website": "https://www.hangseng.com/content/dam/hase/zh_hk/personal/banking-services/pdf/account_opening_document_checklist.pdf",
+      "kyc": {
+        "mainland_passport": "unknown",
+        "mainland_id": "yes",
+        "address_proof": "partial",
+        "remote": "partial",
+        "duration": "",
+        "note": "官网开户文件清单：用 Mobile App 开户的中国内地居民须年满 18 岁、身处香港、持有中国内地住宅地址、有效往来港澳通行证和出入境记录文件；也可以亲临香港分行或位于中国内地的指定分行。身份证明要往来港澳通行证加居民身份证。开立附有投资成分的户口要提供住址证明，内地居民可以用居民户口簿或居住证。"
+      },
+      "fees": {
+        "open": "",
+        "annual": "本站这次只核对了开户条件，费用见官网收费表",
+        "topup": "",
+        "fx": "",
+        "atm": "",
+        "decline": "",
+        "note": ""
+      },
+      "topup": [
+        "fps",
+        "bank"
+      ],
+      "merchants": {},
+      "pros": [
+        "官网明确接受内地居民用 App 开户",
+        "可以在内地指定分行办理"
+      ],
+      "cons": [
+        "用 App 开户要人在香港，并准备出入境记录",
+        "可能被问到开户用途、资金来源等资料"
+      ],
+      "notes": [
+        "和汇丰同属一个集团。以上开户条件来自恒生官网的开户文件清单，我们还没有亲自开户验证。"
+      ],
+      "sources": [
+        {
+          "title": "恒生银行：开立个人户口所需文件（PDF）",
+          "url": "https://www.hangseng.com/content/dam/hase/zh_hk/personal/banking-services/pdf/account_opening_document_checklist.pdf"
+        },
+        {
+          "title": "香港金管局：跨境支付通参与机构",
+          "url": "https://www.hkma.gov.hk/gb_chi/smart-consumers/payment-connect/"
+        }
+      ],
+      "claims": [],
+      "image": null,
+      "verified_at": "2026-12-06"
+    },
+    {
+      "slug": "hsbc-one",
+      "url": "https://usdbee.com/zh/cards/hsbc-one",
+      "status_label": "可申请",
+      "draft": false,
+      "name": "汇丰 HSBC One 账户 + Mastercard 借记卡",
+      "issuer": "香港上海汇丰银行",
+      "sponsor": "",
+      "region": "香港",
+      "type": "hk-bank",
+      "networks": [
+        "mastercard"
+      ],
+      "forms": [
+        "physical"
+      ],
+      "currencies": [],
+      "status": "open",
+      "status_note": "",
+      "restriction": "",
+      "risk": "low",
+      "rating": 0,
+      "summary": "持牌大行的综合账户。持往来港澳通行证可以在内地先用 App 申请，90 日内到香港激活。2026 年起新开的内地客户账户有低额结存费。",
+      "highlights": [
+        "可在内地先申请",
+        "全球汇丰 ATM 免费取现",
+        "存款保障"
+      ],
+      "uses": [
+        {
+          "id": "travel",
+          "why": "官网宣传在全球汇丰 ATM 取现 0 手续费。"
+        },
+        {
+          "id": "receive",
+          "why": "账户支持 SWIFT 国际汇款收款。"
+        },
+        {
+          "id": "hold",
+          "why": "持牌大型银行，存款受香港存款保障计划保障；2026 年起新开账户要保持全面理财总值 1 万港元以上才免低额结存费。"
+        }
+      ],
+      "issuer_says": null,
+      "community": [
+        {
+          "outcome": "opened",
+          "region": "mainland",
+          "date": "2026-10-09",
+          "summary": "用户国庆期间在香港用 App 申请汇丰，线上很快批下，之后顺路到尖沙咀分行补签名，排队约 10 分钟。",
+          "where": "NodeSeek 论坛",
+          "url": "https://www.nodeseek.com/post-972071-1",
+          "promo": true
+        }
+      ],
+      "website": "https://www.hsbc.com.hk/zh-cn/accounts/products/one/",
+      "kyc": {
+        "mainland_passport": "unknown",
+        "mainland_id": "unknown",
+        "address_proof": "unknown",
+        "remote": "partial",
+        "duration": "",
+        "note": "持往来港澳通行证（有效期至少 6 个月）、18–75 岁的新客户，可以在内地或香港用 HSBC HK App 提交申请，之后 90 日内到香港用 App 激活账户，不用去分行。是否还需要内地身份证或地址证明，官网没有说明。"
+      },
+      "fees": {
+        "open": "",
+        "annual": "借记卡年费 $0；2026-01-01 起非香港身份证持有人新开账户，若连续 3 个月平均全面理财总值低于港币 10,000 元，收低额结存服务费每月港币 100 元",
+        "topup": "",
+        "fx": "",
+        "atm": "在全球汇丰 ATM 取现 $0 手续费（官网宣传）；其他银行 ATM 的收费官网未注明",
+        "decline": "",
+        "note": "完整收费以汇丰《银行服务收费简介》为准，该文件每年 2、5、8、11 月 1 日更新。"
+      },
+      "topup": [
+        "bank",
+        "fps",
+        "swift"
+      ],
+      "merchants": {},
+      "pros": [
+        "持牌大型银行，受香港存款保障计划保障",
+        "可以在内地先申请，再到香港激活"
+      ],
+      "cons": [
+        "2026 年起新开内地客户账户有每月港币 100 元低额结存费",
+        "非香港身份证持有人开户后头 6 个月转账和取现限额较低"
+      ],
+      "notes": [
+        "以上内容来自汇丰香港官网的公开资料，我们还没有亲自开户验证。"
+      ],
+      "sources": [
+        {
+          "title": "汇丰香港：汇丰One 账户（简体）",
+          "url": "https://www.hsbc.com.hk/zh-cn/accounts/products/one/"
+        },
+        {
+          "title": "汇丰香港：在香港开立银行账户（内地客户）",
+          "url": "https://www.hsbc.com.hk/zh-cn/international/banking-in-hong-kong/"
+        },
+        {
+          "title": "汇丰香港：银行服务收费",
+          "url": "https://www.hsbc.com.hk/zh-cn/fees/"
+        },
+        {
+          "title": "东方财富：2026 年起内地居民香港开户告别零门槛（2025-12-24）",
+          "url": "https://finance.eastmoney.com/a/202512243601020777.html"
+        }
+      ],
+      "claims": [
+        {
+          "claim": "新开汇丰 One 账户，资产低于 1 万港币每月收 100 港元",
+          "where": "X 上的港卡攻略",
+          "url": "https://x.com/onehopeA9/article/2030878769955901844",
+          "verdict": "true",
+          "official": "汇丰官网写明：2026 年 1 月 1 日起，非香港身份证持有人新开账户，连续 3 个月平均全面理财总值低于港币 10,000 元，每月收港币 100 元。"
+        }
+      ],
+      "image": null,
+      "verified_at": "2026-11-30"
+    },
+    {
+      "slug": "velo-east-west-bank",
+      "url": "https://usdbee.com/zh/cards/velo-east-west-bank",
+      "status_label": "可申请",
+      "draft": false,
+      "name": "Velo by East West Bank（华美银行）美国账户 + 借记卡",
+      "issuer": "East West Bank 华美银行（美国，FDIC 成员）",
+      "sponsor": "",
+      "region": "美国",
+      "type": "overseas-bank",
+      "networks": [],
+      "forms": [
+        "physical"
+      ],
+      "currencies": [
+        "USD"
+      ],
+      "status": "open",
+      "status_note": "",
+      "restriction": "",
+      "risk": "low",
+      "rating": 0,
+      "summary": "华美银行面向海外客户的手机银行，官网列出的开户证件包括「中华人民共和国护照和身份证」，用 App 在线申请美国个人账户和借记卡，存款受 FDIC 保障最高 25 万美元，还能直接汇款到中国的支付宝。",
+      "highlights": [
+        "接受中国护照和身份证",
+        "FDIC 保障",
+        "可汇款到支付宝"
+      ],
+      "uses": [
+        {
+          "id": "hold",
+          "why": "美国个人账户，存款受 FDIC 保障，最高 25 万美元。"
+        },
+        {
+          "id": "receive",
+          "why": "ACH 收款免费，收电汇每笔 10 美元（Global Checking 等账户免收）。"
+        }
+      ],
+      "issuer_says": null,
+      "community": null,
+      "website": "https://www.velobank.com/",
+      "kyc": {
+        "mainland_passport": "yes",
+        "mainland_id": "yes",
+        "address_proof": "unknown",
+        "remote": "yes",
+        "duration": "",
+        "note": "官网列出的开户证件之一是「中华人民共和国护照和身份证」（两者都要），在 App 内扫描证件申请。官网说明银行会审核申请，并可能按申请人所在地限制产品。官网同时提醒中国居民遵守中国的外汇政策，确保购汇和汇款真实合规。"
+      },
+      "fees": {
+        "open": "",
+        "annual": "多数账户只要保持一定的月平均余额就可免账户管理费（具体金额见各账户说明）",
+        "topup": "ACH 收款免费；收电汇每笔 10 美元（Global Checking 等账户免收）",
+        "fx": "",
+        "atm": "",
+        "decline": "",
+        "note": "汇出：美国境内电汇每笔 30 美元；国际电汇每笔 40 美元（以外币到账为 25 美元）；汇到中国支付宝每笔 15 美元；ACH 和行内转账免费。"
+      },
+      "topup": [
+        "swift",
+        "bank"
+      ],
+      "merchants": {},
+      "pros": [
+        "美国 FDIC 保障的银行账户",
+        "官网明确接受中华人民共和国护照和身份证",
+        "可以直接汇款到中国的支付宝"
+      ],
+      "cons": [
+        "账户管理费的豁免余额要求官网没有统一写明",
+        "国际电汇费用较高（每笔 40 美元）"
+      ],
+      "notes": [
+        "官网特别说明：华美银行没有授权任何第三方收费代开个人账户。网上收费「代开美国账户」的中介，并非银行授权。",
+        "第三方攻略称开户需付 300 美元开户费、60 天内存入 2.5 万美元，我们在官网没有找到这项规定；官网只提到高息储蓄要求最低日均余额 2.5 万美元。",
+        "以上内容来自 Velo 官网，我们还没有亲自开户验证。"
+      ],
+      "sources": [
+        {
+          "title": "Velo by East West Bank 官网（开户证件、FDIC、外汇政策提示）",
+          "url": "https://www.velobank.com/"
+        },
+        {
+          "title": "Velo 常见问题（转账费用、限额）",
+          "url": "https://www.velobank.com/en/resources/faq.html"
+        },
+        {
+          "title": "Velo：中国外汇政策说明",
+          "url": "https://www.velobank.com/en/disclosure/capital-control-policy.html"
+        }
+      ],
+      "claims": [
+        {
+          "claim": "华美银行 Velo 开户要付 300 美元开户费，并在 60 天内存入 2.5 万美元",
+          "where": "美国银行账户开户攻略",
+          "url": "https://chenfeiblog.com/us-bank-account-comparison/",
+          "verdict": "unverified",
+          "official": "官网常见问题没有这项规定。官网只说明多数账户保持一定月均余额可免管理费，高息储蓄要求最低日均余额 2.5 万美元。"
+        }
+      ],
+      "image": null,
+      "verified_at": "2026-11-30"
+    },
+    {
+      "slug": "welab-bank",
+      "url": "https://usdbee.com/zh/cards/welab-bank",
+      "status_label": "可申请",
+      "draft": false,
+      "name": "WeLab Bank（汇立银行）+ Mastercard 扣账卡",
+      "issuer": "WeLab Bank（汇立银行）",
+      "sponsor": "",
+      "region": "香港",
+      "type": "hk-bank",
+      "networks": [
+        "mastercard"
+      ],
+      "forms": [],
+      "currencies": [
+        "HKD",
+        "USD",
+        "CNY",
+        "AUD",
+        "CAD",
+        "CHF",
+        "EUR",
+        "GBP",
+        "JPY",
+        "NZD",
+        "SGD"
+      ],
+      "status": "open",
+      "status_note": "",
+      "restriction": "",
+      "risk": "low",
+      "rating": 0,
+      "summary": "香港持牌数字银行，官网明确列出「内地访港旅客」开户条件：人在香港，持内地居民身份证和出入境记录即可在 App 开户，可以用内地手机号和内地地址。",
+      "highlights": [
+        "内地身份证可开户",
+        "11 种货币",
+        "存款保障"
+      ],
+      "uses": [
+        {
+          "id": "travel",
+          "why": "用账户里已持有的币种消费直接扣款，不用换汇；不支持的外币按 Mastercard 汇率另加 1.95%。"
+        },
+        {
+          "id": "subscribe",
+          "why": "Mastercard 扣账卡，可以用美元等币种余额支付海外订阅。"
+        },
+        {
+          "id": "hold",
+          "why": "账户支持 11 种货币，存款受香港存款保障计划保障。"
+        }
+      ],
+      "issuer_says": null,
+      "community": [
+        {
+          "outcome": "frozen",
+          "region": "mainland",
+          "date": "2026-07-17",
+          "summary": "用户称在香港开户约一周后、还没使用就收到关户通知，邮件申诉半个月没有回复；之后账户里的余额被转入银行的未认领账户。",
+          "where": "NodeSeek 论坛",
+          "url": "https://www.nodeseek.com/post-826331-1",
+          "promo": false
+        },
+        {
+          "outcome": "other",
+          "region": "mainland",
+          "date": "2026-10-08",
+          "summary": "用户贴出 WeLab 通知：截至 2026 年 5 月 22 日投资账户无余额、过去 12 个月无活动的内地投资者，须在 10 月 31 日前完成资金来源声明，否则投资账户会被关闭。",
+          "where": "NodeSeek 论坛",
+          "url": "https://www.nodeseek.com/post-970146-1",
+          "promo": false
+        },
+        {
+          "outcome": "other",
+          "region": "mainland",
+          "date": "2026-09-19",
+          "summary": "博主称持内地证件在香港申请 WeLab 需要有效的邀请码，把它排在推荐的最低一档。",
+          "where": "X 用户 @Betaer",
+          "url": "https://x.com/Betaer/status/2101070192419950648",
+          "promo": true
+        }
+      ],
+      "website": "https://www.welab.bank/zh/support/?support-category=bank-account",
+      "kyc": {
+        "mainland_passport": "unknown",
+        "mainland_id": "yes",
+        "address_proof": "unknown",
+        "remote": "no",
+        "duration": "",
+        "note": "内地访港旅客开户要求：年满 18 岁、开户时人在香港、持中国居民身份证正本和有效的出入境记录、有内地或香港手机号、有内地或香港地址。"
+      },
+      "fees": {
+        "open": "",
+        "annual": "",
+        "topup": "本地电子付款及存入的手续费豁免",
+        "fx": "不支持的外币消费：按 Mastercard 汇率换成港元另加 1.95%；用账户里已持有的币种消费，直接从该币种扣款",
+        "atm": "海外 ATM 的运营商可能另收附加费；WeLab 自己的取现手续费见官网收费表",
+        "decline": "",
+        "note": "汇出汇款一般每笔港币 25 元；如果选择由你承担全部手续费，每笔港币 250 元。更改、取消或退回电汇每笔港币 200 元。暂不支持跨境转数快汇出。部分费用只适用于登记地址在香港以外的客户，详见官网《一般服务收费》。"
+      },
+      "topup": [
+        "fps",
+        "bank",
+        "swift"
+      ],
+      "merchants": {},
+      "pros": [
+        "官网明确接受内地访港旅客用内地身份证开户",
+        "可以用内地手机号和内地地址",
+        "账户支持 11 种货币"
+      ],
+      "cons": [
+        "开户时必须人在香港",
+        "不支持的外币消费收 1.95% 兑换费"
+      ],
+      "notes": [
+        "以上内容来自 WeLab Bank 官网支援页面，我们还没有亲自开户验证。"
+      ],
+      "sources": [
+        {
+          "title": "WeLab Bank 支援：开立账户（含内地访港旅客开户要求）",
+          "url": "https://www.welab.bank/zh/support/?support-category=bank-account"
+        },
+        {
+          "title": "WeLab Bank 支援：一般服务收费",
+          "url": "https://www.welab.bank/zh/support/?support-category=bank-account\u0026support-question=general-service-charges"
+        }
+      ],
+      "claims": null,
+      "image": null,
+      "verified_at": "2026-11-30"
+    },
+    {
+      "slug": "za-bank",
+      "url": "https://usdbee.com/zh/cards/za-bank",
+      "status_label": "可申请",
+      "draft": false,
+      "name": "众安银行 ZA Bank + ZA Card（Visa 借记卡）",
+      "issuer": "众安银行（ZA Bank）",
+      "sponsor": "",
+      "region": "香港",
+      "type": "hk-bank",
+      "networks": [
+        "visa"
+      ],
+      "forms": [
+        "physical"
+      ],
+      "currencies": [
+        "HKD",
+        "CNY",
+        "USD",
+        "GBP",
+        "SGD",
+        "EUR",
+        "CAD",
+        "AUD",
+        "JPY",
+        "NZD",
+        "CHF"
+      ],
+      "status": "open",
+      "status_note": "",
+      "restriction": "",
+      "risk": "low",
+      "rating": 0,
+      "summary": "香港持牌虚拟银行，全程 App 开户，无账户管理费、借记卡无年费，可持 11 种货币。官网开户页同时面向香港居民和访港旅客。",
+      "highlights": [
+        "无账户管理费",
+        "11 种货币",
+        "跨境支付通免手续费",
+        "存款保障"
+      ],
+      "uses": [
+        {
+          "id": "travel",
+          "why": "账户支持 11 种货币，出境前可以先在 App 里换汇再刷卡；香港本地 3,000 多台银行 ATM 免费取现。"
+        },
+        {
+          "id": "subscribe",
+          "why": "Visa 借记卡，无年费、无账户管理费，适合放少量余额做每月订阅扣款。"
+        },
+        {
+          "id": "hold",
+          "why": "可以持有港元、美元、人民币等 11 种货币，存款受香港存款保障计划保障。"
+        }
+      ],
+      "issuer_says": null,
+      "community": [
+        {
+          "outcome": "opened",
+          "region": "mainland",
+          "date": "2026-10-01",
+          "summary": "用户从深圳经莲塘口岸入境香港，在口岸附近用手机当场开通众安账户；回深圳后又申请了信用卡并绑定微信支付、支付宝。",
+          "where": "NodeSeek 论坛",
+          "url": "https://www.nodeseek.com/post-959150-1",
+          "promo": true
+        },
+        {
+          "outcome": "opened",
+          "region": "mainland",
+          "date": "2026-10-09",
+          "summary": "用户国庆期间在香港用 App 申请，众安线上「秒开」，并认为众安 App 用起来最顺手；同一趟还开了汇丰、中银香港。",
+          "where": "NodeSeek 论坛",
+          "url": "https://www.nodeseek.com/post-972071-1",
+          "promo": true
+        },
+        {
+          "outcome": "fees",
+          "region": "unknown",
+          "date": "2026-10-17",
+          "summary": "用户收到邮件后发现：余额不足导致交易失败，每次收 120 港元，每月免收次数从 15 次减为 10 次，日均余额 1 万港元以上的 Lv1 用户不计。提醒余额不够时别尝试消费。",
+          "where": "NodeSeek 论坛",
+          "url": "https://www.nodeseek.com/post-989077-1",
+          "promo": false
+        },
+        {
+          "outcome": "opened",
+          "region": "mainland",
+          "date": "2026-09-19",
+          "summary": "博主多次赴港开户后把众安列为必开：持内地证件在香港可以用 App 线上开通，免管理费，他认为是风控最少的一家。",
+          "where": "X 用户 @Betaer",
+          "url": "https://x.com/Betaer/status/2101070192419950648",
+          "promo": true
+        }
+      ],
+      "website": "https://bank.za.group/en/account-open",
+      "kyc": {
+        "mainland_passport": "unknown",
+        "mainland_id": "partial",
+        "address_proof": "unknown",
+        "remote": "no",
+        "duration": "",
+        "note": "官网开户页有「访港旅客」入口，但列出的条件只写了香港身份证、香港手机号和香港住址，没有说明内地访客要带哪些证件。不少开户攻略说内地居民需要人在香港，凭内地身份证和港澳通行证在 App 内开户，我们还没有亲自验证。"
+      },
+      "fees": {
+        "open": "",
+        "annual": "无账户管理费；ZA Card 无年费",
+        "topup": "FPS 转账免费；跨境支付通（内地⇄香港）零手续费",
+        "fx": "",
+        "atm": "在香港 3,000 多台本地银行 ATM 免费取现；海外取现可能收手续费，金额官网未注明",
+        "decline": "",
+        "note": "SWIFT 汇出 ZA Bank 不收费，中间行和收款行费用另计。完整收费见官网《个人客户收费指南》。"
+      },
+      "topup": [
+        "fps",
+        "bank",
+        "cn-remit"
+      ],
+      "merchants": {},
+      "pros": [
+        "香港持牌银行",
+        "全程 App 操作，无账户管理费",
+        "支持跨境支付通，内地与香港实时互转零手续费"
+      ],
+      "cons": [
+        "官网没有说明内地访客需要哪些证件",
+        "海外取现和外币消费的费率官网未注明"
+      ],
+      "notes": [
+        "官网写明 ZA Card 支持 Apple Pay 和 Google Pay。",
+        "以上内容来自众安银行官网的公开资料，我们还没有亲自开户验证。"
+      ],
+      "sources": [
+        {
+          "title": "ZA Bank：开户（Account Opening）",
+          "url": "https://bank.za.group/en/account-open"
+        },
+        {
+          "title": "ZA Bank：ZA Card",
+          "url": "https://bank.za.group/en/za-card"
+        },
+        {
+          "title": "ZA Bank：首页（货币、转账与汇款）",
+          "url": "https://bank.za.group/hk/en"
+        },
+        {
+          "title": "ZA Bank：收费一览",
+          "url": "https://bank.za.group/en/rates-list"
+        }
+      ],
+      "claims": [
+        {
+          "claim": "众安银行要人在香港开户，需要内地身份证、内地手机号和内地储蓄卡",
+          "where": "X 上的港卡攻略",
+          "url": "https://x.com/AI_jacksaku/article/2075419375604260989",
+          "verdict": "partial",
+          "official": "官网开户页有「访港旅客」入口，但列出的条件只写了香港身份证，没有说明内地访客的证件要求。"
+        }
+      ],
+      "image": null,
+      "verified_at": "2026-11-30"
+    },
+    {
+      "slug": "bitget-wallet-card",
+      "url": "https://usdbee.com/zh/cards/bitget-wallet-card",
+      "status_label": "有条件可办",
+      "draft": false,
+      "name": "Bitget Wallet Card",
+      "issuer": "Bitget Wallet",
+      "sponsor": "",
+      "region": "",
+      "type": "crypto",
+      "networks": [],
+      "forms": [
+        "virtual"
+      ],
+      "currencies": [],
+      "status": "limited",
+      "status_note": "官网列出的可申请地区包含中国大陆（只有虚拟卡）；但内地用户常用的 Fiat24 通道据报道自 2026 年 6 月 5 日起暂停新用户开户，App 内可能改为其他发卡方案",
+      "restriction": "",
+      "risk": "high",
+      "rating": 0,
+      "summary": "加密钱包推出的 U 卡，官网可申请地区列表里写了中国大陆（仅虚拟卡）。宣传零年费、无月费，可以用 USDT、USDC 等充值。",
+      "highlights": [
+        "只有虚拟卡",
+        "宣传零年费",
+        "USDT / USDC 充值"
+      ],
+      "uses": [
+        {
+          "id": "crypto",
+          "why": "用 USDT、USDC 等充值后消费，官网可申请地区包含中国大陆（只有虚拟卡）。"
+        },
+        {
+          "id": "subscribe",
+          "why": "虚拟卡、宣传零年费无月费，适合放少量余额做订阅。"
+        }
+      ],
+      "issuer_says": [
+        {
+          "merchants": [
+            "chatgpt"
+          ],
+          "text": "官网常见问题写明可以在接受 Visa 或 Mastercard 的线上和线下商户使用，举例包括 Amazon、ChatGPT、TikTok、Grab 等。",
+          "url": "https://web3.bitget.com/en/card"
+        }
+      ],
+      "community": [
+        {
+          "outcome": "opened",
+          "region": "mainland",
+          "date": "2026-10-09",
+          "summary": "用户在 App 里选择中国地区，上传大陆身份证并刷脸，3–5 分钟机审出卡；可绑微信、支付宝，单笔超过 200 元会被平台收 3% 境外卡费；钱包需留约 10U 激活。",
+          "where": "NodeSeek 论坛",
+          "url": "https://www.nodeseek.com/post-972441-1",
+          "promo": true
+        }
+      ],
+      "website": "https://web3.bitget.com/en/card",
+      "kyc": {
+        "mainland_passport": "unknown",
+        "mainland_id": "unknown",
+        "address_proof": "unknown",
+        "remote": "yes",
+        "duration": "",
+        "note": "官网说明各地区发卡合作方不同，能否开通以当地支持情况为准。"
+      },
+      "fees": {
+        "open": "",
+        "annual": "官网宣传：0 年费、无月费",
+        "topup": "",
+        "fx": "官网称不赚汇率差价，具体费率未注明",
+        "atm": "",
+        "decline": "",
+        "note": "官网说超出每月返现额度后会收标准费用，金额未注明。"
+      },
+      "topup": [
+        "usdt",
+        "usdc"
+      ],
+      "merchants": {},
+      "pros": [
+        "官网明确列出中国大陆为可申请地区",
+        "宣传零年费、无月费"
+      ],
+      "cons": [
+        "发卡机构和合作银行官网未注明",
+        "中国大陆用户只能申请虚拟卡",
+        "由加密平台发行，不是银行存款，没有存款保障"
+      ],
+      "notes": [
+        "Bitget Wallet Card 会按地区提供不同的发卡方案。中文用户讨论最多的是 Fiat24 卡，它据报道已暂停中国大陆新用户开户；也有人提到 App 内还能尝试 DCS 卡，但内地用户能否稳定开通还缺少更多反馈。详见 Fiat24 卡片页。",
+        "有的第三方比较网站把这张卡归为「中国大陆以外地区可用」，和官网常见问题列出的可申请地区（包括中国大陆）不一致。我们以官网为准，建议申请前在 App 里再确认一次。",
+        "官网说也可以用 ETH、SOL 充值；具体支持哪些链，官网没有列出。",
+        "以上内容来自 Bitget Wallet 官网的公开资料，我们还没有亲自开卡验证。"
+      ],
+      "sources": [
+        {
+          "title": "Bitget Wallet Card 官网与常见问题（含可申请地区）",
+          "url": "https://web3.bitget.com/en/card"
+        },
+        {
+          "title": "Biteye：U 卡常见问题（含 Bitget、Fiat24 现状，X）",
+          "url": "https://x.com/BiteyeCN/status/2063936304069706045"
+        }
+      ],
+      "claims": [
+        {
+          "claim": "Bitget Wallet Card 只在中国大陆以外地区可申请",
+          "where": "第三方 U 卡比较网站",
+          "url": "https://penchan.co/cards/cn/",
+          "verdict": "partial",
+          "official": "官网常见问题列出的可申请地区包含中国大陆（只有虚拟卡）；但内地用户主要使用的 Fiat24 通道已暂停新用户。"
+        }
+      ],
+      "image": null,
+      "verified_at": "2026-11-30"
+    },
+    {
+      "slug": "biyapay-card",
+      "url": "https://usdbee.com/zh/cards/biyapay-card",
+      "status_label": "有条件可办",
+      "draft": false,
+      "name": "BiyaPay 速卡（虚拟卡）",
+      "issuer": "BiyaPay",
+      "sponsor": "",
+      "region": "",
+      "type": "crypto",
+      "networks": [],
+      "forms": [
+        "virtual"
+      ],
+      "currencies": [],
+      "status": "limited",
+      "status_note": "官网没有写明是否接受中国大陆用户申请；帮助中心写明卡片覆盖 190 多个国家和地区，但在中国大陆境内使用受限",
+      "restriction": "",
+      "risk": "high",
+      "rating": 0,
+      "summary": "X 上常被提到的虚拟卡，帮助中心称覆盖 190 多个国家和地区、支持 40 多种当地货币，可用于跨境购物和服务订阅，但在中国大陆境内使用受限。官网没有写明是否接受中国大陆用户申请。",
+      "highlights": [
+        "190+ 国家和地区可用",
+        "支持 40+ 种货币"
+      ],
+      "uses": [
+        {
+          "id": "crypto",
+          "why": "加密支付平台发行的虚拟卡，帮助中心称可用于跨境购物和服务订阅。"
+        }
+      ],
+      "issuer_says": null,
+      "community": null,
+      "website": "https://www.biyapay.com/en/help/409-biya-easycard/1827-what-functions-does-biyapay-speed-card-have",
+      "kyc": {
+        "mainland_passport": "unknown",
+        "mainland_id": "unknown",
+        "address_proof": "unknown",
+        "remote": "unknown",
+        "duration": "",
+        "note": "帮助中心介绍了卡片功能，没有列出开卡需要哪些证件，也没有写明是否接受中国大陆居民申请。"
+      },
+      "fees": {
+        "open": "",
+        "annual": "",
+        "topup": "",
+        "fx": "",
+        "atm": "",
+        "decline": "",
+        "note": "本站还没有找到官网公开的完整费率表。"
+      },
+      "topup": [],
+      "merchants": {},
+      "pros": [
+        "帮助中心称覆盖 190 多个国家和地区"
+      ],
+      "cons": [
+        "官网没有写明是否接受中国大陆用户申请",
+        "在中国大陆境内使用受限",
+        "加密平台发行，资金没有存款保障"
+      ],
+      "notes": [
+        "以上内容来自 BiyaPay 帮助中心，我们还没有亲自开卡验证。"
+      ],
+      "sources": [
+        {
+          "title": "BiyaPay 帮助中心：速卡有哪些功能",
+          "url": "https://www.biyapay.com/en/help/409-biya-easycard/1827-what-functions-does-biyapay-speed-card-have"
+        }
+      ],
+      "claims": [
+        {
+          "claim": "BiyaPay 虚拟卡大陆用户护照就能开",
+          "where": "X 上的 U 卡推荐帖",
+          "url": "https://x.com/Suu766/status/2096129449725174257",
+          "verdict": "unverified",
+          "official": "官网没有写明开卡证件和是否接受中国大陆用户，只写明卡片在中国大陆境内使用受限。"
+        }
+      ],
+      "image": null,
+      "verified_at": "2026-12-06"
+    },
+    {
+      "slug": "cmb-wing-lung",
+      "url": "https://usdbee.com/zh/cards/cmb-wing-lung",
+      "status_label": "有条件可办",
+      "draft": false,
+      "name": "招商永隆银行 一卡通账户",
+      "issuer": "招商永隆银行（招商银行集团）",
+      "sponsor": "",
+      "region": "香港",
+      "type": "hk-bank",
+      "networks": [],
+      "forms": [
+        "physical"
+      ],
+      "currencies": [
+        "HKD",
+        "CNY"
+      ],
+      "status": "limited",
+      "status_note": "据 2026 年 5 月媒体实测，内地客户须已持有其他香港银行、券商或保险账户证明，或是招商银行金葵花客户（资产 50 万元人民币以上）",
+      "restriction": "",
+      "risk": "low",
+      "rating": 0,
+      "summary": "招商银行旗下的香港银行，和内地招行联系紧密，常被内地用户用来做跨境转账。2026 年 5 月起对内地客户提高了开户门槛。",
+      "highlights": [
+        "和内地招行互转方便",
+        "港币人民币双币"
+      ],
+      "uses": [
+        {
+          "id": "hold",
+          "why": "港币、人民币账户，招商银行集团成员，和内地招行之间转账方便。"
+        }
+      ],
+      "issuer_says": null,
+      "community": [
+        {
+          "outcome": "other",
+          "region": "mainland",
+          "date": "2026-09-19",
+          "summary": "博主不推荐招商永隆，认为产品少、费率高；称存款要求 1 万港元以上，需要先在 App 预约，再到网点排队开户。",
+          "where": "X 用户 @Betaer",
+          "url": "https://x.com/Betaer/status/2101070192419950648",
+          "promo": true
+        }
+      ],
+      "website": "https://www.cmbwinglungbank.com/wlb_corporate/hk/about-us/service-guide/apply-now/account-opening-appointment.html",
+      "kyc": {
+        "mainland_passport": "unknown",
+        "mainland_id": "unknown",
+        "address_proof": "unknown",
+        "remote": "no",
+        "duration": "",
+        "note": "官网要求先用「招商永隆银行」App 预约开户。X 上有用户说可以在内地预约申请，但必须到香港分行激活；官网没有说明内地客户的具体流程。所需证件见官网《开户所需证明文件》清单。"
+      },
+      "fees": {
+        "open": "",
+        "annual": "一卡通账户收服务月费，金额和豁免条件见官网《服务收费手册》（2026 年 6 月 30 日生效）；X 上有用户称存款满 1 万港币可免",
+        "topup": "",
+        "fx": "",
+        "atm": "",
+        "decline": "",
+        "note": "账户提供双币提款卡，支持港币存取和人民币提取。"
+      },
+      "topup": [
+        "bank",
+        "fps",
+        "cn-remit"
+      ],
+      "merchants": {},
+      "pros": [
+        "招商银行集团成员，和内地招行转账方便"
+      ],
+      "cons": [
+        "2026 年 5 月起对内地客户提高开户门槛（据报道）",
+        "账户有服务月费，存款不足可能被收费",
+        "必须到香港分行办理"
+      ],
+      "notes": [
+        "以上内容来自招商永隆银行官网和公开报道，我们还没有亲自开户验证。"
+      ],
+      "sources": [
+        {
+          "title": "招商永隆银行：预约开户",
+          "url": "https://www.cmbwinglungbank.com/wlb_corporate/hk/about-us/service-guide/apply-now/account-opening-appointment.html"
+        },
+        {
+          "title": "招商永隆银行：一卡通服务",
+          "url": "https://www.cmbwinglungbank.com/wlb_corporate/hk/personal/deposits/wing-lung-all-in-one-card-services.html"
+        },
+        {
+          "title": "招商永隆银行：服务收费",
+          "url": "https://www.cmbwinglungbank.com/wlb_corporate/hk/about-us/service-guide/service-fee/index.html"
+        },
+        {
+          "title": "星岛头条：部分中资行暂停内地客开投资户（2026-05-29）",
+          "url": "https://www.stheadline.com/zh-hans/realtime-finance/3577426/港部分中资行暂停内地客开投资户-遏非法跨境炒股-深圳商家吃闭门羹感无奈"
+        },
+        {
+          "title": "X 用户的港卡开户经验（含招商永隆激活）",
+          "url": "https://x.com/Betaer/status/2101070192419950648"
+        }
+      ],
+      "claims": [
+        {
+          "claim": "招商永隆开户后必须到香港分行激活才能用",
+          "where": "X 上的港卡开户经验",
+          "url": "https://x.com/Betaer/status/2101070192419950648",
+          "verdict": "unverified",
+          "official": "官网只说明要用 App 预约开户，没有说明内地客户的激活流程。"
+        }
+      ],
+      "image": null,
+      "verified_at": "2026-11-30"
+    },
+    {
+      "slug": "dogpay",
+      "url": "https://usdbee.com/zh/cards/dogpay",
+      "status_label": "有条件可办",
+      "draft": false,
+      "name": "DogPay 卡",
+      "issuer": "DogPay（加拿大 STRATUSPAY FINTECH LIMITED 等，持美国、加拿大货币服务商登记）",
+      "sponsor": "",
+      "region": "",
+      "type": "crypto",
+      "networks": [
+        "visa",
+        "mastercard"
+      ],
+      "forms": [
+        "virtual",
+        "physical"
+      ],
+      "currencies": [],
+      "status": "limited",
+      "status_note": "卡片条款的禁止地区名单里没有中国，但官网说最终能否开卡取决于地区、身份认证和发卡合作方规则",
+      "restriction": "",
+      "risk": "high",
+      "rating": 0,
+      "summary": "X 上被称为「用下来比较舒服」的 U 卡平台，有虚拟卡和实体卡，用 USDT 充值。条款的禁止地区不含中国，个人申请要提供护照。",
+      "highlights": [
+        "虚拟卡和实体卡",
+        "USDT 充值"
+      ],
+      "uses": [
+        {
+          "id": "crypto",
+          "why": "用 USDT 充值，有虚拟卡和实体卡。"
+        }
+      ],
+      "issuer_says": [
+        {
+          "merchants": [
+            "chatgpt"
+          ],
+          "text": "官网卡片页把 ChatGPT、Midjourney 和云服务列为「AI / SaaS」使用场景，同时说明每笔交易仍受商户、卡组织、余额和风控规则影响。",
+          "url": "https://dogpay.com/us/cards"
+        }
+      ],
+      "community": [
+        {
+          "outcome": "other",
+          "region": "unknown",
+          "date": "2025-12-25",
+          "summary": "博主比较了几家虚拟卡平台后，认为 DogPay 用下来最顺手；PokePay 他自己用得不多。",
+          "where": "X 用户 @bayasecom",
+          "url": "https://x.com/bayasecom/status/2004159530176024779",
+          "promo": false
+        }
+      ],
+      "website": "https://dogpay.com/us/cards",
+      "kyc": {
+        "mainland_passport": "partial",
+        "mainland_id": "unknown",
+        "address_proof": "unknown",
+        "remote": "yes",
+        "duration": "",
+        "note": "卡片条款写明个人申请人需要提供政府签发的证件（护照）和税号（如适用）。禁止地区名单包括阿富汗、越南、也门等，没有中国。"
+      },
+      "fees": {
+        "open": "",
+        "annual": "",
+        "topup": "",
+        "fx": "",
+        "atm": "",
+        "decline": "",
+        "note": "官网卡片页没有列出具体费用，费用以 App 内显示为准。"
+      },
+      "topup": [
+        "usdt"
+      ],
+      "merchants": {},
+      "pros": [
+        "条款的禁止地区名单不含中国",
+        "有虚拟卡和实体卡"
+      ],
+      "cons": [
+        "费用官网未注明",
+        "发卡合作方官网未注明",
+        "卡片条款部分内容尚未填写，可靠性有待观察"
+      ],
+      "notes": [
+        "官网说先用支持的 USDT 网络充值，在 App 内兑换后再充进卡里；官网列出的稳定币网络有 Ethereum、TRON、Solana、Base。",
+        "以上内容来自 DogPay 官网公开资料，我们还没有亲自开卡验证。"
+      ],
+      "sources": [
+        {
+          "title": "DogPay 卡片页面",
+          "url": "https://dogpay.com/us/cards"
+        },
+        {
+          "title": "DogPay 卡片计划条款（禁止地区、证件要求）",
+          "url": "https://dogpay.com/us/card-program-terms"
+        },
+        {
+          "title": "X 上的虚拟卡平台对比帖",
+          "url": "https://x.com/bayasecom/status/2004159530176024779"
+        }
+      ],
+      "claims": null,
+      "image": null,
+      "verified_at": "2026-11-30"
+    },
+    {
+      "slug": "icbc-asia",
+      "url": "https://usdbee.com/zh/cards/icbc-asia",
+      "status_label": "有条件可办",
+      "draft": false,
+      "name": "工银亚洲 ICBC (Asia) 账户 + 银联借记卡",
+      "issuer": "中国工商银行（亚洲）",
+      "sponsor": "",
+      "region": "香港",
+      "type": "hk-bank",
+      "networks": [
+        "unionpay"
+      ],
+      "forms": [
+        "physical"
+      ],
+      "currencies": [
+        "HKD",
+        "CNY"
+      ],
+      "status": "limited",
+      "status_note": "内地见证开户只接受持香港长期签注（三个月以上，留学、外派、务工等）的内地居民，不接受旅游等短期出境人士",
+      "restriction": "",
+      "risk": "low",
+      "rating": 0,
+      "summary": "中资银行，可以在内地工行网点办理「见证开户」，但只限持香港长期签注、去香港留学或工作的内地居民。借记卡走银联，在内地工行 ATM 取款免手续费。",
+      "highlights": [
+        "内地工行见证开户",
+        "内地工行 ATM 免费取款"
+      ],
+      "uses": [
+        {
+          "id": "hold",
+          "why": "港元和人民币账户，在内地工行 ATM 取款免手续费。"
+        }
+      ],
+      "issuer_says": null,
+      "community": null,
+      "website": "https://www.icbcasia.com/hk/tc/cross-border/cross-border-account-opening/account-opening-witness-service/default.html",
+      "kyc": {
+        "mainland_passport": "unknown",
+        "mainland_id": "yes",
+        "address_proof": "unknown",
+        "remote": "partial",
+        "duration": "",
+        "note": "见证开户要带境内有效身份证件和港澳通行证（须有三个月以上长期有效签注）。先网上申请，打印申请表后 14 天内到内地指定的见证网点办理，逾期作废；之后客服会电话核实，再寄出银行卡。只开储蓄账户的内地访客，据报道仍可申请，但视审批结果。"
+      },
+      "fees": {
+        "open": "",
+        "annual": "",
+        "topup": "",
+        "fx": "",
+        "atm": "在内地工行 ATM 取款免手续费；经银通或银联网络在澳门、内地或海外 ATM 取现，每笔收港币 10 元或港币 / 人民币 15 元；海外取现功能默认关闭，需先开通",
+        "decline": "",
+        "note": "账户月费、低额结存费和外币兑换费，见官网收费表。"
+      },
+      "topup": [
+        "bank",
+        "fps",
+        "cn-remit"
+      ],
+      "merchants": {},
+      "pros": [
+        "中资银行，可以在内地工行网点见证开户",
+        "内地工行 ATM 取款免手续费"
+      ],
+      "cons": [
+        "见证开户只接受持香港长期签注的内地居民",
+        "借记卡只有银联，海外刷卡场景受限",
+        "2026 年 5 月起暂不受理内地访客开立投资账户（据报道）"
+      ],
+      "notes": [
+        "以上内容来自工银亚洲官网的公开资料，我们还没有亲自开户验证。"
+      ],
+      "sources": [
+        {
+          "title": "工银亚洲：见证开户服务",
+          "url": "https://www.icbcasia.com/hk/tc/cross-border/cross-border-account-opening/account-opening-witness-service/default.html"
+        },
+        {
+          "title": "工银亚洲：借记卡",
+          "url": "https://www.icbcasia.com/hk/tc/personal/banking/others/debit-card/default.html"
+        },
+        {
+          "title": "星岛头条：部分中资行暂停内地客开投资户（2026-05-29）",
+          "url": "https://www.stheadline.com/zh-hans/realtime-finance/3577426/港部分中资行暂停内地客开投资户-遏非法跨境炒股-深圳商家吃闭门羹感无奈"
+        }
+      ],
+      "claims": null,
+      "image": null,
+      "verified_at": "2026-11-30"
+    },
+    {
+      "slug": "ifast-global-bank",
+      "url": "https://usdbee.com/zh/cards/ifast-global-bank",
+      "status_label": "有条件可办",
+      "draft": false,
+      "name": "iFAST Global Bank 奕丰环球银行（英国）多币种账户 + 借记卡",
+      "issuer": "iFAST Global Bank Limited（英国持牌银行，FCA 注册号 716167）",
+      "sponsor": "",
+      "region": "英国",
+      "type": "overseas-bank",
+      "networks": [],
+      "forms": [
+        "virtual",
+        "physical"
+      ],
+      "currencies": [
+        "GBP",
+        "USD",
+        "EUR",
+        "HKD",
+        "SGD",
+        "CNY",
+        "JPY",
+        "CHF",
+        "AED",
+        "CAD",
+        "AUD"
+      ],
+      "status": "limited",
+      "status_note": "官网没有公开可开户的国家名单；大量开户攻略和用户反馈称中国大陆居民可以在线申请，审核时间从几天到几周不等",
+      "restriction": "",
+      "risk": "low",
+      "rating": 0,
+      "summary": "英国持牌数字银行，App 在线开户、视频认证，不用去英国也不用去香港。11 种货币一个账户，开户和账户维护免费，借记卡外币消费和境外取现不收费，存款受英国 FSCS 保障最高 12 万英镑。",
+      "highlights": [
+        "远程开户",
+        "11 种货币",
+        "刷卡和境外取现免费",
+        "FSCS 保障"
+      ],
+      "uses": [
+        {
+          "id": "travel",
+          "why": "借记卡外币消费和境外取现不收手续费（ATM 运营方可能另收）。"
+        },
+        {
+          "id": "subscribe",
+          "why": "借记卡外币消费不收手续费，适合用英镑、美元等支付海外订阅。"
+        },
+        {
+          "id": "receive",
+          "why": "接收境外 SWIFT、SEPA 汇款免费，汇款行和中间行费用另计。"
+        },
+        {
+          "id": "hold",
+          "why": "11 种货币含人民币，存款受英国 FSCS 保障，最高 12 万英镑。"
+        }
+      ],
+      "issuer_says": null,
+      "community": [
+        {
+          "outcome": "rejected",
+          "region": "mainland",
+          "date": "2026-10-14",
+          "summary": "用户用手机翻拍电脑屏幕上的身份证照片申请被拒；联系客服后银行回复决定维持不变，也不再受理补充材料和新申请。回帖提醒屏幕翻拍的证件会被识别拒绝。",
+          "where": "NodeSeek 论坛",
+          "url": "https://www.nodeseek.com/post-981903-1",
+          "promo": false
+        },
+        {
+          "outcome": "opened",
+          "region": "mainland",
+          "date": "2026-10-14",
+          "summary": "同一帖里另一位用户称，前几天给家人申请了 iFAST，顺利通过。",
+          "where": "NodeSeek 论坛",
+          "url": "https://www.nodeseek.com/post-981903-1#4",
+          "promo": false
+        }
+      ],
+      "website": "https://www.ifastgb.com/en/account-opening-home",
+      "kyc": {
+        "mainland_passport": "unknown",
+        "mainland_id": "unknown",
+        "address_proof": "yes",
+        "remote": "yes",
+        "duration": "",
+        "note": "官网写明全程在 App 内在线申请。官网没有列出接受哪些国家的证件；第三方攻略普遍称可以用中国身份证或护照，并上传近 3 个月内带姓名和完整地址的账单作为地址证明，开户后需从本人名下账户入金激活。"
+      },
+      "fees": {
+        "open": "免费",
+        "annual": "账户维护免费，无年费",
+        "topup": "收款（含境外 SWIFT、SEPA）免费，汇款行和中间行费用另计；汇出到英国境外按币种收费：美元 18 美元、港币 145 港元、人民币 126 元、欧元 12 欧元（SEPA 欧元免费）",
+        "fx": "借记卡外币消费不收手续费；跨币种汇款免费",
+        "atm": "境外取现不收手续费（ATM 运营方可能另收）",
+        "decline": "",
+        "note": "第三张起补办实体卡每张 5 英镑。"
+      },
+      "topup": [
+        "swift",
+        "bank"
+      ],
+      "merchants": {},
+      "pros": [
+        "英国持牌银行，存款受 FSCS 保障最高 12 万英镑",
+        "在线开户，不用出境",
+        "11 种货币含人民币，刷卡和境外取现不收手续费"
+      ],
+      "cons": [
+        "官网没有公开说明中国大陆居民的开户条件",
+        "审核时间不稳定，也有被拒的情况",
+        "汇出到境外的固定手续费较高（如美元每笔 18 美元）"
+      ],
+      "notes": [
+        "官网称借记卡有电子卡和实体卡两种；卡组织官网未注明。",
+        "以上内容来自 iFAST Global Bank 官网，我们还没有亲自开户验证。"
+      ],
+      "sources": [
+        {
+          "title": "iFAST Global Bank：在线开户",
+          "url": "https://www.ifastgb.com/en/account-opening-home"
+        },
+        {
+          "title": "iFAST Global Bank：收费一览",
+          "url": "https://www.ifastgb.com/en/fees"
+        },
+        {
+          "title": "iFAST Global Bank：激活电子卡和实体借记卡",
+          "url": "https://www.ifastgb.com/en/personal-banking/article-details/321802/How-to-Activate-Your-iFAST-Multi-Currency-Digital--Physical-Debit-Card"
+        }
+      ],
+      "claims": [
+        {
+          "claim": "iFAST 英国银行支持中国大陆身份证远程开户",
+          "where": "X 上的开户教程",
+          "url": "https://x.com/zynqorw/article/2083102472554656001",
+          "verdict": "unverified",
+          "official": "官网写明在线申请，但没有公开说明接受哪些国家的证件。很多用户反馈用中国证件成功开户，也有被拒的。"
+        }
+      ],
+      "image": null,
+      "verified_at": "2026-11-30"
+    },
+    {
+      "slug": "infini-card",
+      "url": "https://usdbee.com/zh/cards/infini-card",
+      "status_label": "有条件可办",
+      "draft": false,
+      "name": "Infini 稳定币卡（Lite / Lite Plus / Pro / Max）",
+      "issuer": "Infini（BP SG Investment Holding Limited，公司地址在香港）",
+      "sponsor": "",
+      "region": "香港",
+      "type": "crypto",
+      "networks": [
+        "visa",
+        "mastercard"
+      ],
+      "forms": [
+        "virtual"
+      ],
+      "currencies": [
+        "USD"
+      ],
+      "status": "limited",
+      "status_note": "官方帮助中心的 KYC 受限名单和平台、卡片限制名单里都没有中国大陆，完成一级认证（KYC L1）就能开卡；但二级认证（KYC L2）不接受中国大陆的地址证明，所以内地居民用不了美元、欧元收款等法币功能",
+      "restriction": "",
+      "risk": "high",
+      "rating": 0,
+      "summary": "用 USDT、USDC 充值的稳定币卡，分 Lite、Lite Plus、Pro、Max 四种虚拟卡，首张免费、无年费。官网写明 Lite 卡支持 ChatGPT 和 Claude 订阅，AI 订阅还有返现。官方 KYC 受限名单里没有中国大陆，但内地居民只能用到一级认证的功能。",
+      "highlights": [
+        "首张卡免费、无年费",
+        "美元消费 0 手续费",
+        "官网写明支持 AI 订阅",
+        "USDT / USDC 充值"
+      ],
+      "uses": [
+        {
+          "id": "crypto",
+          "why": "把 USDT、USDC 充值到账户后刷卡消费，稳定币充值免费，美元消费不收手续费。"
+        },
+        {
+          "id": "subscribe",
+          "why": "官网写明 Lite 卡支持 ChatGPT 和 Claude 订阅；名单内 AI 商户直接扣费可返现 30%，每月上限 10 美元（Standard 会员）。"
+        },
+        {
+          "id": "travel",
+          "why": "Pro 卡外汇转换费 1%；Max 卡外汇转换费 0%，但香港以外的交易收 1% 跨境交易费。"
+        }
+      ],
+      "issuer_says": [
+        {
+          "merchants": [
+            "chatgpt",
+            "claude"
+          ],
+          "text": "官网首页写明 Lite 卡「支持 ChatGPT 和 Claude 订阅」；Lite Plus 卡是「美国卡 BIN」，「支持 ChatGPT、Claude」。",
+          "url": "https://infini.money/zh-CN/personal"
+        },
+        {
+          "merchants": [
+            "chatgpt",
+            "claude"
+          ],
+          "text": "价目页写明名单内 AI 商户直接扣费可获 AI 返现：Standard 会员 30%、每月上限 10 美元，Professional 会员 50%、每月上限 10 美元。",
+          "url": "https://infini.money/zh-CN/pricing?type=personal"
+        }
+      ],
+      "community": [
+        {
+          "outcome": "other",
+          "region": "unknown",
+          "date": "2026-11-11",
+          "summary": "推广帖作者称 KYC 需要中国大陆护照加海外地址证明，或其他海外证件。官方帮助中心写的是一级认证只需证件和人脸，地址证明属于二级认证。",
+          "where": "NodeSeek 论坛",
+          "url": "https://www.nodeseek.com/post-1045071-1",
+          "promo": true
+        },
+        {
+          "outcome": "other",
+          "region": "unknown",
+          "date": "2026-11-11",
+          "summary": "用户称上周六申请开卡，几天后仍没出卡；问了几次客服都说已反馈，开卡申请不能撤销，充进去的 10 美元也提不出来。",
+          "where": "NodeSeek 论坛",
+          "url": "https://www.nodeseek.com/post-1045071-1#7",
+          "promo": true
+        },
+        {
+          "outcome": "other",
+          "region": "unknown",
+          "date": "2026-11-27",
+          "summary": "用户称充值的 11U 迟迟没到账，原本想开的 Lite Plus 卡入口也关闭了；发帖人回复说感恩节期间充值可能延迟。",
+          "where": "NodeSeek 论坛",
+          "url": "https://www.nodeseek.com/post-1084417-1#4",
+          "promo": true
+        }
+      ],
+      "website": "https://infini.money/zh-CN/personal",
+      "kyc": {
+        "mainland_passport": "unknown",
+        "mainland_id": "unknown",
+        "address_proof": "partial",
+        "remote": "yes",
+        "duration": "官网：大多数账户 24–48 小时内获批",
+        "note": "认证分两级：KYC L1 只要证件和人脸识别，就能开卡（最多 10 张）、转账提现每日 3,000 美元；KYC L2 要上传地址证明，帮助中心写明不接受中国大陆等地的地址证明。官网没有写明 L1 接受哪些证件。帮助中心说审核会同时参考国籍、居住地、证件签发地和登录地区。"
+      },
+      "fees": {
+        "open": "首张卡免费，之后每张 10 美元；首次充值至少 10 美元（计入卡余额）",
+        "annual": "无年费，月费 0",
+        "topup": "稳定币充值免费；链上提现收网络费（Gas）",
+        "fx": "美元消费 0%；非美元消费的外汇转换费：Lite 3%、Lite Plus 2%、Pro 1%、Max 0%（Max 在香港以外的交易另收 1% 跨境交易费）",
+        "atm": "",
+        "decline": "",
+        "note": "退款手续费 1%；交易撤销每笔 0.10 美元（Lite、Lite Plus、Pro）；Max 卡低于 50 美元的交易每笔收 0.30 美元。Lite Plus 只对 Professional 及以上会员开放（近 30 天日均资产至少 2,000 美元）。官网首页写 Lite Plus「0% 外汇加价」，价目页写外汇转换费 2%，以交易确认前显示的费用为准。"
+      },
+      "topup": [
+        "usdt",
+        "usdc"
+      ],
+      "merchants": {},
+      "pros": [
+        "官方 KYC 受限名单里没有中国大陆，一级认证就能开卡",
+        "首张卡免费、无年费，美元消费不收手续费",
+        "官网写明 Lite 卡支持 ChatGPT 和 Claude 订阅"
+      ],
+      "cons": [
+        "二级认证不接受中国大陆地址证明，内地居民用不了法币收款等功能",
+        "官网首页和价目页的外汇费用写法不一致",
+        "加密平台发行，资金没有存款保障；发卡银行官网未注明"
+      ],
+      "notes": [
+        "官网还提供稳定币理财（Infini Earn），收益浮动且不保本，和卡片功能无关。",
+        "以上内容来自 Infini 官网和帮助中心的公开资料，我们还没有亲自开卡验证。"
+      ],
+      "sources": [
+        {
+          "title": "Infini 个人版首页（卡种、AI 订阅说明）",
+          "url": "https://infini.money/zh-CN/personal"
+        },
+        {
+          "title": "Infini 个人版价目页（卡片费用、会员等级）",
+          "url": "https://infini.money/zh-CN/pricing?type=personal"
+        },
+        {
+          "title": "Infini 帮助中心：KYC 受限国家和地区",
+          "url": "https://help.infini.money/zh-CN/articles/17563181-kyc-%E5%8F%97%E9%99%90%E5%9B%BD%E5%AE%B6%E5%92%8C%E5%9C%B0%E5%8C%BA"
+        },
+        {
+          "title": "Infini 帮助中心：平台及各产品限制国家/地区名单",
+          "url": "https://help.infini.money/zh-CN/articles/17731209-infini-%E5%B9%B3%E5%8F%B0%E5%8F%8A%E5%90%84%E4%BA%A7%E5%93%81%E9%99%90%E5%88%B6%E5%9B%BD%E5%AE%B6-%E5%9C%B0%E5%8C%BA%E5%90%8D%E5%8D%95"
+        },
+        {
+          "title": "Infini 帮助中心：如何开始身份认证（KYC L1 / L2）",
+          "url": "https://help.infini.money/zh-CN/articles/17327160-%E5%A6%82%E4%BD%95%E5%BC%80%E5%A7%8B%E8%BA%AB%E4%BB%BD%E8%AE%A4%E8%AF%81"
+        },
+        {
+          "title": "Infini 服务条款",
+          "url": "https://infini.money/zh-CN/terms"
+        }
+      ],
+      "claims": [
+        {
+          "claim": "Infini Card 中国大陆目前无法申请",
+          "where": "第三方加密卡对比网站 penchan.co",
+          "url": "https://penchan.co/cards/cn/infini/",
+          "verdict": "partial",
+          "official": "官方 KYC 受限名单和平台、卡片限制名单里都没有中国大陆，完成一级认证就能开卡；但二级认证不接受中国大陆地址证明，法币收款等功能内地居民用不了。"
+        }
+      ],
+      "image": null,
+      "verified_at": "2026-12-06"
+    },
+    {
+      "slug": "kast-card",
+      "url": "https://usdbee.com/zh/cards/kast-card",
+      "status_label": "有条件可办",
+      "draft": false,
+      "name": "KAST 卡",
+      "issuer": "KAST",
+      "sponsor": "",
+      "region": "",
+      "type": "crypto",
+      "networks": [],
+      "forms": [
+        "virtual"
+      ],
+      "currencies": [],
+      "status": "limited",
+      "status_note": "帮助中心没有公开完整的可用国家名单，只说注册时在国家下拉列表里能看到是否支持；并明确禁止用 VPN 绕过地区限制",
+      "restriction": "",
+      "risk": "high",
+      "rating": 0,
+      "summary": "加密货币卡。帮助中心说能否申请要看注册时的国家下拉列表，没有公开写明是否支持中国大陆；并写明用 VPN 从不支持的地区访问违反服务条款，身份认证时会用多种方法核对所在地。",
+      "highlights": [
+        "按注册地区判断能否申请",
+        "禁止用 VPN 绕过地区限制"
+      ],
+      "uses": [
+        {
+          "id": "crypto",
+          "why": "加密平台发行的消费卡。"
+        }
+      ],
+      "issuer_says": null,
+      "community": null,
+      "website": "https://concierge.kast.xyz/hc/en-us/articles/13939999566095-Is-the-KAST-Card-Available-in-My-Country",
+      "kyc": {
+        "mainland_passport": "unknown",
+        "mainland_id": "unknown",
+        "address_proof": "unknown",
+        "remote": "unknown",
+        "duration": "",
+        "note": "帮助中心说，能否申请以注册时国家下拉列表显示的为准；用 VPN 从不支持的国家访问违反服务条款，身份认证时会用多种方法核对所在地，不只看 IP。"
+      },
+      "fees": {
+        "open": "",
+        "annual": "",
+        "topup": "",
+        "fx": "",
+        "atm": "",
+        "decline": "",
+        "note": "本站这次只核对了地区规则，费用见官网。"
+      },
+      "topup": [],
+      "merchants": {},
+      "pros": [
+        "帮助中心对地区限制和 VPN 的规则写得明确"
+      ],
+      "cons": [
+        "没有公开写明是否支持中国大陆",
+        "加密平台发行，资金没有存款保障"
+      ],
+      "notes": [
+        "以上内容来自 KAST 帮助中心，我们还没有亲自开卡验证。"
+      ],
+      "sources": [
+        {
+          "title": "KAST 帮助中心：KAST 卡在我的国家可以用吗",
+          "url": "https://concierge.kast.xyz/hc/en-us/articles/13939999566095-Is-the-KAST-Card-Available-in-My-Country"
+        }
+      ],
+      "claims": [],
+      "image": null,
+      "verified_at": "2026-12-06"
+    },
+    {
+      "slug": "mox-bank",
+      "url": "https://usdbee.com/zh/cards/mox-bank",
+      "status_label": "有条件可办",
+      "draft": false,
+      "name": "Mox Bank 虚拟银行账户 + Mox Card",
+      "issuer": "Mox Bank Limited（渣打银行等合资的香港虚拟银行）",
+      "sponsor": "",
+      "region": "香港",
+      "type": "hk-bank",
+      "networks": [],
+      "forms": [],
+      "currencies": [],
+      "status": "limited",
+      "status_note": "官网写明访港旅客开户「目前只限获邀请人士」，开户全程要身处香港",
+      "restriction": "",
+      "risk": "low",
+      "rating": 0,
+      "summary": "渣打银行等合资的香港虚拟银行。官网开户页写明访港旅客可以用内地身份证在 App 开户，但目前只限获邀请人士，开户全程要人在香港，审批约 7 个工作日。",
+      "highlights": [
+        "接受内地身份证（限邀请）",
+        "可绑微信支付、支付宝",
+        "跨境支付通参与行",
+        "存款保障"
+      ],
+      "uses": [
+        {
+          "id": "hold",
+          "why": "香港持牌虚拟银行，合资格存款受香港存款保障计划保障。"
+        }
+      ],
+      "issuer_says": null,
+      "community": null,
+      "website": "https://mox.com/account-open/",
+      "kyc": {
+        "mainland_passport": "unknown",
+        "mainland_id": "partial",
+        "address_proof": "no",
+        "remote": "no",
+        "duration": "官网：用内地身份证申请约 7 个工作日审批",
+        "note": "官网列出的访港旅客开户条件（目前只限获邀请人士）：年满 18 岁、开户期间身处香港、持有内地居民身份证正本、往来港澳通行证正本和国家移民管理局出入境记录（须显示本次入境香港）、有效的内地或香港住址、能在香港收短信和接电话的内地或香港手机号。开户要在 App 内拍摄身份证并自拍，不接受上传照片。"
+      },
+      "fees": {
+        "open": "",
+        "annual": "本站这次只核对了开户条件，费用见官网收费表",
+        "topup": "",
+        "fx": "",
+        "atm": "",
+        "decline": "",
+        "note": "官网：须从本人名下的香港或内地持牌银行账户转入至少港币 1,000 元、人民币 950 元或 130 美元，完成前部分交易限额为零。"
+      },
+      "topup": [
+        "bank",
+        "fps"
+      ],
+      "merchants": {},
+      "pros": [
+        "官网接受内地身份证开户",
+        "Mox Card 可以绑定微信支付和支付宝"
+      ],
+      "cons": [
+        "目前只限获邀请人士",
+        "开户全程要人在香港，审批约 7 个工作日",
+        "内地身份证用户暂时用不了 Mox Credit、Invest 等服务"
+      ],
+      "notes": [
+        "以上内容来自 Mox 官网的开户页和访港旅客常见问题，我们还没有亲自开户验证。"
+      ],
+      "sources": [
+        {
+          "title": "Mox：开立账户（香港居民与访港旅客条件）",
+          "url": "https://mox.com/account-open/"
+        },
+        {
+          "title": "Mox：访港旅客常见问题",
+          "url": "https://mox.com/faqs-other/"
+        },
+        {
+          "title": "香港金管局：跨境支付通参与机构",
+          "url": "https://www.hkma.gov.hk/gb_chi/smart-consumers/payment-connect/"
+        }
+      ],
+      "claims": [],
+      "image": null,
+      "verified_at": "2026-12-06"
+    },
+    {
+      "slug": "ocbc-singapore",
+      "url": "https://usdbee.com/zh/cards/ocbc-singapore",
+      "status_label": "有条件可办",
+      "draft": false,
+      "name": "华侨银行 OCBC 新加坡远程开户（Statement Savings + Global Savings）",
+      "issuer": "华侨银行 OCBC（新加坡）",
+      "sponsor": "",
+      "region": "新加坡",
+      "type": "overseas-bank",
+      "networks": [],
+      "forms": [
+        "physical"
+      ],
+      "currencies": [
+        "SGD",
+        "USD"
+      ],
+      "status": "limited",
+      "status_note": "远程开户接受中国大陆电子护照，但只适用于已在新加坡或计划很快去新加坡工作、学习或生活的人，需要提供移居证明",
+      "restriction": "",
+      "risk": "low",
+      "rating": 0,
+      "summary": "新加坡三大银行之一。官网的远程开户通道接受中国大陆电子护照，用 OCBC App 在线申请，但面向准备移居新加坡的人，需要工作录用信、入学通知书等证明，首笔存款至少 3,000 新元。",
+      "highlights": [
+        "接受大陆电子护照",
+        "新元美元双账户"
+      ],
+      "uses": [
+        {
+          "id": "hold",
+          "why": "同时开立新元和美元账户；非居民 Statement Savings 最低结余 1,000 新元。"
+        },
+        {
+          "id": "travel",
+          "why": "Global Savings 账户用 OCBC 借记卡外币消费不收外币交易手续费。"
+        }
+      ],
+      "issuer_says": null,
+      "community": null,
+      "website": "https://www.ocbc.com/personal-banking/digital-banking/sg-bank-account",
+      "kyc": {
+        "mainland_passport": "yes",
+        "mainland_id": "partial",
+        "address_proof": "yes",
+        "remote": "yes",
+        "duration": "收到文件后 21 个工作日内给出结果",
+        "note": "官网条件：18 岁以上，持中国大陆（或香港、马来西亚、印尼）电子护照；需要身份证、能读 NFC 的手机、地址和资金来源证明；并须在 7 天内用邮件补交 3 个月内的移居证明（新加坡工作录用信、入学通知书、ICA 原则批准信、新加坡水电或租房合同、有效准证等）。"
+      },
+      "fees": {
+        "open": "",
+        "annual": "低于最低结余每月收 10 新元，头 12 个月免收；非居民 Statement Savings 最低结余 1,000 新元",
+        "topup": "首笔存款至少 3,000 新元，须在开户后 90 天内从本人名下银行账户一次存入（不接受电子钱包）",
+        "fx": "Global Savings 账户用 OCBC 借记卡外币消费不收外币交易手续费",
+        "atm": "",
+        "decline": "",
+        "note": ""
+      },
+      "topup": [
+        "swift",
+        "bank"
+      ],
+      "merchants": {},
+      "pros": [
+        "新加坡大银行，App 远程开户",
+        "官网明确接受中国大陆电子护照",
+        "自动开立新元和美元两个账户"
+      ],
+      "cons": [
+        "只适用于准备移居新加坡的人，需要移居证明",
+        "首笔存款至少 3,000 新元",
+        "低于最低结余要收费（头 12 个月免）"
+      ],
+      "notes": [
+        "网上有攻略称「中国居民零门槛远程开 OCBC」，按官网说明，远程通道要求提供移居新加坡的证明，不是面向所有内地居民。",
+        "以上内容来自 OCBC 新加坡官网，我们还没有亲自开户验证。"
+      ],
+      "sources": [
+        {
+          "title": "OCBC：远程开立新加坡账户（资格、证件、首笔存款）",
+          "url": "https://www.ocbc.com/personal-banking/digital-banking/sg-bank-account"
+        },
+        {
+          "title": "OCBC：Global Savings 多币种账户",
+          "url": "https://www.ocbc.com/personal-banking/deposits/multi-currency-global-savings-account"
+        },
+        {
+          "title": "OCBC：Statement Savings 账户",
+          "url": "https://www.ocbc.com/personal-banking/deposits/statement-passbook-savings-account"
+        }
+      ],
+      "claims": [
+        {
+          "claim": "中国居民可以零门槛远程开 OCBC 新加坡账户",
+          "where": "开户攻略文章",
+          "url": "https://zhuanlan.zhihu.com/p/2073080347164784107",
+          "verdict": "partial",
+          "official": "远程开户确实接受中国大陆电子护照，但官网要求申请人已在或计划去新加坡工作、学习或生活，并补交移居证明，首笔存款至少 3,000 新元。"
+        }
+      ],
+      "image": null,
+      "verified_at": "2026-11-30"
+    },
+    {
+      "slug": "payoneer",
+      "url": "https://usdbee.com/zh/cards/payoneer",
+      "status_label": "有条件可办",
+      "draft": false,
+      "name": "Payoneer 派安盈收款账户 + 随心付卡（Mastercard）",
+      "issuer": "Payoneer 派安盈（卡片由 Payoneer Europe Ltd 或 First Century Bank 发行）",
+      "sponsor": "",
+      "region": "",
+      "type": "overseas-bank",
+      "networks": [
+        "mastercard"
+      ],
+      "forms": [
+        "physical",
+        "virtual"
+      ],
+      "currencies": [
+        "USD",
+        "EUR",
+        "GBP",
+        "CAD"
+      ],
+      "status": "limited",
+      "status_note": "账户面向有业务收款的用户（外贸、跨境电商、自由职业者）；随心付卡是商业卡，要求账户过去 6 个月内收款至少 100 美元",
+      "restriction": "",
+      "risk": "low",
+      "rating": 0,
+      "summary": "跨境收款平台，内地的外贸、跨境电商和自由职业者用得很多，收到的美元可以提现到中国的银行账户。附带的 Mastercard 随心付卡是商业卡，要有一定收款记录才能申请。",
+      "highlights": [
+        "外贸收款常用",
+        "可提现到国内银行"
+      ],
+      "uses": [
+        {
+          "id": "receive",
+          "why": "面向外贸、跨境电商和自由职业者的收款平台，收到的美元可以提现到中国的银行账户。"
+        }
+      ],
+      "issuer_says": null,
+      "community": null,
+      "website": "https://www.payoneer.com/zh-hans/",
+      "kyc": {
+        "mainland_passport": "unknown",
+        "mainland_id": "unknown",
+        "address_proof": "unknown",
+        "remote": "yes",
+        "duration": "",
+        "note": "官网说账户用于商业用途，开户需要提供业务资料和身份证件。卡片目前不向邮寄或实际地址在俄罗斯、印度的客户发行，没有提到中国。"
+      },
+      "fees": {
+        "open": "",
+        "annual": "账户年费 29.95 美元，只在连续 12 个月收款低于 6,000 美元时收取；卡片年费 29.95 美元（首张卡）",
+        "topup": "提现到本地银行账户：同币种约 1.5 美元；非本地货币提现 1%–4%，视地区和交易量而定",
+        "fx": "刷卡消费不涉及换汇最高 1.8%，涉及换汇最高 3.5%；账户内币种互换 0.5%",
+        "atm": "ATM 取现每笔 3.15 美元，另加最高 1.8%（涉及换汇最高 3.5%）",
+        "decline": "",
+        "note": "额外的虚拟卡免费；补发实体卡 12.95 美元。"
+      },
+      "topup": [
+        "bank"
+      ],
+      "merchants": {},
+      "pros": [
+        "内地外贸和自由职业者常用的收款渠道",
+        "收款可以提现到中国的银行账户"
+      ],
+      "cons": [
+        "面向有业务收款的用户，不适合只想办一张消费卡的人",
+        "卡片有年费，刷卡换汇费最高 3.5%",
+        "卡片要求过去 6 个月收款至少 100 美元"
+      ],
+      "notes": [
+        "以上内容来自 Payoneer 官网的公开资料，我们还没有亲自开户验证。"
+      ],
+      "sources": [
+        {
+          "title": "Payoneer 中文官网",
+          "url": "https://www.payoneer.com/zh-hans/"
+        },
+        {
+          "title": "Payoneer 随心付卡（商业卡）",
+          "url": "https://www.payoneer.com/zh-hans/commercial-card/"
+        },
+        {
+          "title": "Payoneer 收费标准（中文）",
+          "url": "https://www.payoneer.com/zh-hans/about/pricing/"
+        },
+        {
+          "title": "Payoneer 账户说明",
+          "url": "https://www.payoneer.com/payoneer-account/"
+        }
+      ],
+      "claims": null,
+      "image": null,
+      "verified_at": "2026-11-30"
+    },
+    {
+      "slug": "pokepay",
+      "url": "https://usdbee.com/zh/cards/pokepay",
+      "status_label": "有条件可办",
+      "draft": false,
+      "name": "PokePay 虚拟卡 / 实体卡",
+      "issuer": "PokePay Technology Co., Ltd.（加拿大 FINTRAC 登记的货币服务商）",
+      "sponsor": "",
+      "region": "",
+      "type": "crypto",
+      "networks": [
+        "visa"
+      ],
+      "forms": [
+        "virtual",
+        "physical"
+      ],
+      "currencies": [],
+      "status": "limited",
+      "status_note": "官网没有写明是否接受中国大陆用户，网站内容标注「只供居住在香港的香港居民」浏览；X 上有用户称用内地资料完成了认证",
+      "restriction": "",
+      "risk": "high",
+      "rating": 0,
+      "summary": "X 上推荐较多的 U 卡之一，Visa 虚拟卡 10 秒出卡，可以用 USDT、USDC 充值。官网没有写明是否接受中国大陆用户，申请前要先确认自己是否符合条件。",
+      "highlights": [
+        "0 月费 0 年费",
+        "0% 跨境手续费",
+        "虚拟卡和实体卡"
+      ],
+      "uses": [
+        {
+          "id": "crypto",
+          "why": "用 USDT、USDC 充值的 Visa 卡。"
+        },
+        {
+          "id": "subscribe",
+          "why": "虚拟卡即开即用，官网列明 0 月费、0 年费。"
+        },
+        {
+          "id": "travel",
+          "why": "官网列明 0% 跨境交易手续费，有实体卡。"
+        }
+      ],
+      "issuer_says": null,
+      "community": null,
+      "website": "https://pokepay.cc/",
+      "kyc": {
+        "mainland_passport": "unknown",
+        "mainland_id": "unknown",
+        "address_proof": "unknown",
+        "remote": "yes",
+        "duration": "官网：虚拟卡 10 秒出卡，实体卡一般 10–30 个工作日寄到",
+        "note": "官网常见问题提示填写姓名要和证件一致，「用护照上的英文名」。官网没有列出接受哪些证件，也没有提到中国大陆。"
+      },
+      "fees": {
+        "open": "官网：开卡费低至 5U",
+        "annual": "官网：0 月费、0 年费",
+        "topup": "",
+        "fx": "官网：0% 跨境交易手续费",
+        "atm": "",
+        "decline": "",
+        "note": "每日限额港币 100,000 元。"
+      },
+      "topup": [
+        "usdt",
+        "usdc"
+      ],
+      "merchants": {},
+      "pros": [
+        "官网列明的费用低：0 月费、0 年费、0% 跨境手续费",
+        "有虚拟卡和实体卡"
+      ],
+      "cons": [
+        "官网没有写明是否接受中国大陆用户",
+        "发卡银行官网未注明",
+        "加密平台发行，资金没有存款保障"
+      ],
+      "notes": [
+        "官网列出的牌照包括加拿大 FINTRAC 货币服务商登记（M24040069）和波兰虚拟资产服务商登记。官网称实体卡支持用 USDT、USDC、BTC、ETH 充值。",
+        "以上内容来自 PokePay 官网公开资料，我们还没有亲自开卡验证。"
+      ],
+      "sources": [
+        {
+          "title": "PokePay 官网首页（牌照、费用）",
+          "url": "https://pokepay.cc/"
+        },
+        {
+          "title": "PokePay 个人卡页面",
+          "url": "https://pokepay.cc/personal.html"
+        },
+        {
+          "title": "PokePay 常见问题",
+          "url": "https://pokepay.cc/faq.html"
+        },
+        {
+          "title": "X 上的 U 卡推荐帖（提到 PokePay 护照可开）",
+          "url": "https://x.com/Suu766/status/2096129449725174257"
+        }
+      ],
+      "claims": [
+        {
+          "claim": "PokePay 是大陆 KYC 可开的海外卡",
+          "where": "X 上的开卡教程预告",
+          "url": "https://x.com/InfiCheesy/status/2037926610389848444",
+          "verdict": "unverified",
+          "official": "官网没有写明是否接受中国大陆用户，网站内容标注只供香港居民浏览。"
+        }
+      ],
+      "image": null,
+      "verified_at": "2026-11-30"
+    },
+    {
+      "slug": "standard-chartered-hk",
+      "url": "https://usdbee.com/zh/cards/standard-chartered-hk",
+      "status_label": "有条件可办",
+      "draft": false,
+      "name": "渣打香港 Easy Banking + 多货币 Mastercard 扣账卡",
+      "issuer": "渣打银行（香港）",
+      "sponsor": "",
+      "region": "香港",
+      "type": "hk-bank",
+      "networks": [
+        "mastercard",
+        "unionpay"
+      ],
+      "forms": [
+        "physical"
+      ],
+      "currencies": [],
+      "status": "limited",
+      "status_note": "官网的手机开户要求香港身份证；没有香港身份证的内地居民，需要先向银行确认能不能开户",
+      "restriction": "",
+      "risk": "low",
+      "rating": 0,
+      "summary": "持牌大行。Easy Banking 最低结余港币 10,000 元，不收低额结存费。官网手机开户只写了香港身份证，内地居民的开户途径官网没有写明。",
+      "highlights": [
+        "Easy Banking 免低额费",
+        "银联卡免兑换费"
+      ],
+      "uses": [
+        {
+          "id": "travel",
+          "why": "银联单币卡消费不收交易及兑换手续费；Priority、Premium 客户海外取现手续费豁免。"
+        },
+        {
+          "id": "receive",
+          "why": "账户支持 SWIFT 国际汇款收款。"
+        },
+        {
+          "id": "hold",
+          "why": "Easy Banking 最低结余港币 1 万元，低额结存服务费全免。"
+        }
+      ],
+      "issuer_says": null,
+      "community": [
+        {
+          "outcome": "other",
+          "region": "mainland",
+          "date": "2026-09-19",
+          "summary": "博主称持内地证件线上申请渣打后，到分行被告知只能开优先理财（Priority），需要提供他行 100 万港元的存款证明。",
+          "where": "X 用户 @Betaer",
+          "url": "https://x.com/Betaer/status/2101070192419950648",
+          "promo": true
+        }
+      ],
+      "website": "https://www.sc.com/hk/zh/deposits/savings-accounts/mobile-account-opening/",
+      "kyc": {
+        "mainland_passport": "unknown",
+        "mainland_id": "unknown",
+        "address_proof": "unknown",
+        "remote": "no",
+        "duration": "",
+        "note": "官网写的手机开户条件是：持有效香港身份证（2018 年版本）、年满 18 岁、没有渣打香港存款户口、住在香港或中国内地。往来港澳通行证、内地身份证和护照都没有列出。另据 2025 年底的媒体报道，渣打的远程视频认证会核对申请人是否身在香港。"
+      },
+      "fees": {
+        "open": "",
+        "annual": "Easy Banking：最低结余港币 10,000 元，低额结存服务费全免；Premium 理财：港币 100,000 元，全免；优先理财：港币 1,000,000 元，不足每季收港币 900 元",
+        "topup": "",
+        "fx": "银联单币卡消费不收交易及兑换手续费；多货币 Mastercard 扣账卡的兑换加价官网未注明",
+        "atm": "Priority、Premium 客户海外取现手续费豁免；银联卡海外 ATM 取现收 0.5% 跨境费",
+        "decline": "",
+        "note": "完整收费见官网《服务收费》文件。"
+      },
+      "topup": [
+        "fps",
+        "bank",
+        "swift"
+      ],
+      "merchants": {},
+      "pros": [
+        "持牌大行",
+        "Easy Banking 没有低额结存费"
+      ],
+      "cons": [
+        "官网没有面向内地居民的开户说明",
+        "据报道远程认证会核对申请人是否在香港"
+      ],
+      "notes": [
+        "以上内容来自渣打香港官网的公开资料，我们还没有亲自开户验证。"
+      ],
+      "sources": [
+        {
+          "title": "渣打香港：手机开立储蓄户口（开户条件、账户级别与结余要求）",
+          "url": "https://www.sc.com/hk/zh/deposits/savings-accounts/mobile-account-opening/"
+        },
+        {
+          "title": "渣打香港：提款卡与扣账卡",
+          "url": "https://www.sc.com/hk/zh/bank-with-us/atm-card/"
+        },
+        {
+          "title": "渣打香港：服务收费",
+          "url": "https://www.sc.com/hk/zh/help/service-charges/"
+        },
+        {
+          "title": "东方财富：2026 年起内地居民香港开户告别零门槛（2025-12-24）",
+          "url": "https://finance.eastmoney.com/a/202512243601020777.html"
+        }
+      ],
+      "claims": [],
+      "image": null,
+      "verified_at": "2026-11-30"
+    },
+    {
+      "slug": "wise",
+      "url": "https://usdbee.com/zh/cards/wise",
+      "status_label": "有条件可办",
+      "draft": false,
+      "name": "Wise 多币种账户（中国大陆居民暂无 Wise 卡）",
+      "issuer": "Wise",
+      "sponsor": "",
+      "region": "",
+      "type": "overseas-bank",
+      "networks": [],
+      "forms": [],
+      "currencies": [],
+      "status": "limited",
+      "status_note": "Wise 中国页面只列出「全球汇款」和「快速收款」两项功能，没有 Wise 卡；人民币相关服务对中国大陆公民另有限制",
+      "restriction": "",
+      "risk": "low",
+      "rating": 0,
+      "summary": "X 上常有人说「2026 年 Wise 支持身份证开户、能拿实体卡」。按 Wise 官网中国页面，中国大陆居民目前能用的是汇款和收款，没有 Wise 借记卡；也不能用 Wise 账户接收人民币。",
+      "highlights": [
+        "汇款费率下单前可见"
+      ],
+      "uses": [
+        {
+          "id": "receive",
+          "why": "Wise 中国页面列出的功能是全球汇款和快速收款。"
+        }
+      ],
+      "issuer_says": null,
+      "community": [
+        {
+          "outcome": "other",
+          "region": "mainland",
+          "date": "2026-06-08",
+          "summary": "博主写的身份证开户流程：居住地选中国大陆，上传身份证正反面和手持自拍，审核约 1–3 个工作日，建议首次入金 200 美元以上。",
+          "where": "X 用户 @noahduck283",
+          "url": "https://x.com/noahduck283/status/2063953953335939302",
+          "promo": false
+        }
+      ],
+      "website": "https://wise.com/cn/availability/",
+      "kyc": {
+        "mainland_passport": "unknown",
+        "mainland_id": "unknown",
+        "address_proof": "unknown",
+        "remote": "yes",
+        "duration": "",
+        "note": "官网中国页面写着「怎样使用 Wise 取决于你住在哪里」，中国只列出全球汇款和快速收款两项功能。官网没有说明中国大陆居民开户接受哪种证件。"
+      },
+      "fees": {
+        "open": "",
+        "annual": "",
+        "topup": "",
+        "fx": "",
+        "atm": "",
+        "decline": "",
+        "note": "具体汇款费用在下单页面显示。"
+      },
+      "topup": [
+        "bank"
+      ],
+      "merchants": {},
+      "pros": [
+        "持牌跨境汇款机构，汇款费率在下单前就能看到"
+      ],
+      "cons": [
+        "官网中国页面没有 Wise 卡",
+        "不能用 Wise 账户接收人民币",
+        "从中国银行账户或支付宝汇出人民币，只限非中国大陆公民（港澳台居民可以）"
+      ],
+      "notes": [
+        "X 上有教程用德国等海外资料注册来获得实体卡，这需要提供不真实的居住地址，违反 Wise 的条款，我们不建议这样做。",
+        "X 上也有帖子称 Wise 在 2026 年 4 月 17 日宣布全面支持中国大陆身份证开户，我们在 Wise 官网没有找到这则公告。",
+        "以上内容来自 Wise 官网公开资料，我们还没有亲自开户验证。"
+      ],
+      "sources": [
+        {
+          "title": "Wise：在中国可以使用的功能",
+          "url": "https://wise.com/cn/availability/"
+        },
+        {
+          "title": "Wise 帮助中心：人民币汇款指南",
+          "url": "https://wise.com/zh-cn/help/articles/2955298/"
+        },
+        {
+          "title": "X 上的 Wise 身份证开户教程（与官网说法不一致）",
+          "url": "https://x.com/noahduck283/status/2063953953335939302"
+        }
+      ],
+      "claims": [
+        {
+          "claim": "2026 年 4 月 17 日起 Wise 全面支持中国大陆身份证开户",
+          "where": "X 上的 Wise 开户帖",
+          "url": "https://x.com/Municalleneae/status/2046545715015610370",
+          "verdict": "unverified",
+          "official": "我们在 Wise 官网没有找到这则公告。官网中国页面只列出汇款和收款两项功能。"
+        },
+        {
+          "claim": "大陆用户也能拿到 Wise 实体卡和虚拟卡",
+          "where": "X 上的 Wise 实体卡教程",
+          "url": "https://x.com/abs11281/status/2019431328215887938",
+          "verdict": "false",
+          "official": "Wise 中国页面没有 Wise 卡。教程里的做法是用德国等海外资料注册，这需要提供不真实的居住地址，违反 Wise 条款。"
+        }
+      ],
+      "image": null,
+      "verified_at": "2026-11-30"
+    },
+    {
+      "slug": "fiat24-card",
+      "url": "https://usdbee.com/zh/cards/fiat24-card",
+      "status_label": "暂停新申请",
+      "draft": false,
+      "name": "Fiat24 瑞士账户 + Mastercard 借记卡（Bitget Wallet、SafePal 入口）",
+      "issuer": "Fiat24（品牌持有方及 Mastercard 主要发卡方 SR Saphirstein AG，瑞士）",
+      "sponsor": "",
+      "region": "瑞士",
+      "type": "crypto",
+      "networks": [
+        "mastercard"
+      ],
+      "forms": [
+        "virtual"
+      ],
+      "currencies": [
+        "USD",
+        "EUR",
+        "CHF",
+        "CNH"
+      ],
+      "status": "paused",
+      "status_note": "SafePal 中文官方账号转发 Fiat24 通知：自 2026 年 6 月 5 日起，暂停中国大陆地区新用户的开户申请；Fiat24 文档目前也显示暂不接受新的客户申请",
+      "restriction": "",
+      "risk": "high",
+      "rating": 0,
+      "summary": "曾经是内地用户讨论最多的「U 卡」：通过 Bitget Wallet 或 SafePal 开一个瑞士 Fiat24 账户，拿到 Mastercard 虚拟卡，可以用身份证认证、用 USDC 充值。目前暂停新用户开户，已开卡的用户据称不受影响。",
+      "highlights": [
+        "瑞士账户",
+        "可持人民币离岸余额"
+      ],
+      "uses": [
+        {
+          "id": "crypto",
+          "why": "用 USDC 充值的瑞士账户和 Mastercard 虚拟卡，加密资产存入换成法币余额 0%（需付链上 Gas 费）。"
+        }
+      ],
+      "issuer_says": null,
+      "community": null,
+      "website": "https://docs.fiat24.com/",
+      "kyc": {
+        "mainland_passport": "yes",
+        "mainland_id": "yes",
+        "address_proof": "unknown",
+        "remote": "yes",
+        "duration": "",
+        "note": "Fiat24 文档有专门的中国居民身份认证说明：手机定位在中国大陆时，可以通过微信小程序用中国身份证或护照完成认证。但目前暂停接受新的开户申请。"
+      },
+      "fees": {
+        "open": "SafePal 入口：开户和账户管理不收费",
+        "annual": "",
+        "topup": "SafePal 入口：加密资产存入换成法币余额 0%（需支付链上 Gas 费）",
+        "fx": "SafePal 入口：非美元消费收 1% 货币兑换费",
+        "atm": "",
+        "decline": "",
+        "note": "退款处理费每笔 1 美元 / 1 欧元 / 1 瑞郎 / 7 元人民币（2026 年 5 月 15 日起）。卡片激活需要账户里至少有 10 美元、欧元或瑞郎。"
+      },
+      "topup": [
+        "usdc"
+      ],
+      "merchants": {},
+      "pros": [
+        "曾支持中国身份证认证",
+        "瑞士账户，可以持有美元、欧元、瑞郎和人民币离岸余额"
+      ],
+      "cons": [
+        "目前暂停新用户开户",
+        "只有虚拟卡",
+        "通过钱包 App 申请，出问题时客服链路较长"
+      ],
+      "notes": [
+        "Bitget Wallet Card 和 SafePal 卡在中国大陆的主要通道都是 Fiat24，所以这两张卡对内地新用户同样受影响。已经开卡的用户，据 X 上的转述可以继续使用。",
+        "2026 年 1 月起，X 上已有用户提醒 Fiat24 对中国大陆身份证认证逐步收紧，建议改用带芯片的护照认证。"
+      ],
+      "sources": [
+        {
+          "title": "SafePal 中文官方 X：Fiat24 暂停中国大陆新用户开户通知",
+          "url": "https://x.com/SafePalCN/status/2062435078974980311"
+        },
+        {
+          "title": "Fiat24 文档首页（暂不接受新客户申请的提示）",
+          "url": "https://docs.fiat24.com/"
+        },
+        {
+          "title": "Fiat24 文档：中国居民身份认证",
+          "url": "https://docs.fiat24.com/user/misc/china-national-id.md"
+        },
+        {
+          "title": "Fiat24 文档：Mastercard 借记卡",
+          "url": "https://docs.fiat24.com/user/payments/mastercard-debit.md"
+        },
+        {
+          "title": "SafePal 帮助中心：Fiat 账户与 Mastercard 费率",
+          "url": "https://safepalsupport.zendesk.com/hc/en-us/articles/22647224575643/"
+        },
+        {
+          "title": "X 用户转述的 Fiat24 暂停中国大陆新用户通知（2026 年 6 月）",
+          "url": "https://x.com/HanPaoao/status/2062420805733232775"
+        }
+      ],
+      "claims": [
+        {
+          "claim": "Fiat24 自 2026 年 6 月 5 日起暂停中国大陆新用户开户",
+          "where": "X 用户转述的通知",
+          "url": "https://x.com/HanPaoao/status/2062420805733232775",
+          "verdict": "true",
+          "official": "SafePal 中文官方账号发布了同样的通知；Fiat24 文档目前也显示暂不接受新的客户申请。"
+        }
+      ],
+      "image": null,
+      "verified_at": "2026-11-30"
+    },
+    {
+      "slug": "dupay",
+      "url": "https://usdbee.com/zh/cards/dupay",
+      "status_label": "已停止服务",
+      "draft": false,
+      "name": "Dupay（原 Depay）虚拟卡",
+      "issuer": "Dupay（原 Depay）",
+      "sponsor": "",
+      "region": "",
+      "type": "crypto",
+      "networks": [
+        "visa",
+        "mastercard"
+      ],
+      "forms": [
+        "virtual"
+      ],
+      "currencies": [
+        "USD"
+      ],
+      "status": "closed",
+      "status_note": "官网现在只显示「Service terminated」（服务已终止），我们在 2026 年 11 月 30 日查看时确认",
+      "restriction": "",
+      "risk": "high",
+      "rating": 0,
+      "summary": "曾经常被推荐用来订阅海外服务的 USDT 虚拟卡。官网现在只剩一行服务终止通知，请不要再往里充值；如有余额，请联系官方客服。",
+      "highlights": [],
+      "uses": [],
+      "issuer_says": null,
+      "community": null,
+      "website": "https://dupay.one/",
+      "kyc": {
+        "mainland_passport": "unknown",
+        "mainland_id": "unknown",
+        "address_proof": "unknown",
+        "remote": "unknown",
+        "duration": "",
+        "note": ""
+      },
+      "fees": {
+        "open": "",
+        "annual": "",
+        "topup": "",
+        "fx": "",
+        "atm": "",
+        "decline": "",
+        "note": "服务已经终止，费用不再列出。"
+      },
+      "topup": [
+        "usdt"
+      ],
+      "merchants": {},
+      "pros": [],
+      "cons": [
+        "服务已终止"
+      ],
+      "notes": [
+        "官网 dupay.one 目前只显示服务终止，并给出客服邮箱 support@dupay.one。终止的具体日期和余额处理办法，官网没有说明。",
+        "我们 2026 年 11 月 30 日查看时，App Store 上的 Dupay Pro 页面也已经不存在。"
+      ],
+      "sources": [
+        {
+          "title": "Dupay 官网（服务终止通知）",
+          "url": "https://dupay.one/"
+        }
+      ],
+      "claims": null,
+      "image": null,
+      "verified_at": "2026-11-30"
+    },
+    {
+      "slug": "ant-bank-hk",
+      "url": "https://usdbee.com/zh/cards/ant-bank-hk",
+      "status_label": "需在支持地区居住",
+      "draft": false,
+      "name": "蚂蚁银行（香港）",
+      "issuer": "蚂蚁银行（香港）有限公司",
+      "sponsor": "",
+      "region": "香港",
+      "type": "hk-bank",
+      "networks": [],
+      "forms": [],
+      "currencies": [],
+      "status": "unavailable",
+      "status_note": "官网首页写明服务只适用于香港居民，不适用于没有香港居民身份的内地及海外用户",
+      "restriction": "residence",
+      "risk": "low",
+      "rating": 0,
+      "summary": "蚂蚁集团旗下的香港虚拟银行，和 AlipayHK 关联。官网首页写明服务只适用于香港居民，不适用于没有香港居民身份的内地及海外用户。",
+      "highlights": [
+        "跨境支付通参与行",
+        "存款保障"
+      ],
+      "uses": [],
+      "issuer_says": null,
+      "community": null,
+      "website": "https://www.antbank.hk/home?lang=zh_hk",
+      "kyc": {
+        "mainland_passport": "no",
+        "mainland_id": "no",
+        "address_proof": "unknown",
+        "remote": "unknown",
+        "duration": "",
+        "note": "官网首页写明服务只适用于香港居民。这里的限制看的是香港居民身份，内地居民即使人在香港也不在服务范围内。"
+      },
+      "fees": {
+        "open": "",
+        "annual": "",
+        "topup": "",
+        "fx": "",
+        "atm": "",
+        "decline": "",
+        "note": ""
+      },
+      "topup": [
+        "fps"
+      ],
+      "merchants": {},
+      "pros": [
+        "香港持牌虚拟银行"
+      ],
+      "cons": [
+        "官网写明只服务香港居民"
+      ],
+      "notes": [
+        "网上一些开户攻略仍把它列为内地访客可开的银行，与官网说法不一致。"
+      ],
+      "sources": [
+        {
+          "title": "蚂蚁银行（香港）官网首页",
+          "url": "https://www.antbank.hk/home?lang=zh_hk"
+        },
+        {
+          "title": "香港金管局：跨境支付通参与机构",
+          "url": "https://www.hkma.gov.hk/gb_chi/smart-consumers/payment-connect/"
+        }
+      ],
+      "claims": [
+        {
+          "claim": "蚂蚁银行持内地证件也能在香港开户",
+          "where": "X 上的港卡开户对照表",
+          "url": "https://x.com/Betaer/status/2101070192419950648",
+          "verdict": "false",
+          "official": "官网首页写明服务只适用于香港居民，不适用于没有香港居民身份的内地及海外用户。"
+        }
+      ],
+      "image": null,
+      "verified_at": "2026-12-06"
+    },
+    {
+      "slug": "bybit-card",
+      "url": "https://usdbee.com/zh/cards/bybit-card",
+      "status_label": "需在支持地区居住",
+      "draft": false,
+      "name": "Bybit Card",
+      "issuer": "Bybit",
+      "sponsor": "",
+      "region": "",
+      "type": "crypto",
+      "networks": [
+        "visa",
+        "mastercard"
+      ],
+      "forms": [
+        "virtual",
+        "physical"
+      ],
+      "currencies": [
+        "USD"
+      ],
+      "status": "unavailable",
+      "status_note": "Bybit 官方帮助中心的「服务受限国家」把中国大陆列为不提供服务的地区",
+      "restriction": "residence",
+      "risk": "high",
+      "rating": 0,
+      "summary": "交易所 Bybit 发行的卡，在 X 上被很多人推荐，说能绑微信、支付宝。但 Bybit 的服务条款把中国大陆列为不提供服务的地区，卡片也只对指定地区开放。",
+      "highlights": [
+        "Visa 和 Mastercard",
+        "虚拟卡和实体卡",
+        "USDT / USDC 充值"
+      ],
+      "uses": [
+        {
+          "id": "crypto",
+          "why": "交易所发行的卡，用 USDT、USDC 等加密资产充值消费。"
+        }
+      ],
+      "issuer_says": null,
+      "community": null,
+      "website": "https://www.bybit.com/en/cards/",
+      "kyc": {
+        "mainland_passport": "unknown",
+        "mainland_id": "unknown",
+        "address_proof": "yes",
+        "remote": "unknown",
+        "duration": "",
+        "note": "官方常见问题列出的发卡地区是：AIFC、阿根廷、格鲁吉亚、哈萨克斯坦、澳大利亚、墨西哥、巴西、秘鲁和「亚太地区」，亚太和澳大利亚卡要求验证居住地址。X 上有人说现在要「护照 + 格鲁吉亚地址」才能开卡，这意味着要提供境外住址，违反真实居住地要求。 这里的限制看的是居住地，不是国籍：住在中国大陆的用户不在服务范围内；长期住在支持地区的中国公民能否用中国护照认证，官网未注明。"
+      },
+      "fees": {
+        "open": "",
+        "annual": "",
+        "topup": "",
+        "fx": "",
+        "atm": "",
+        "decline": "",
+        "note": ""
+      },
+      "topup": [
+        "usdt",
+        "usdc"
+      ],
+      "merchants": {},
+      "pros": [],
+      "cons": [
+        "Bybit 服务条款把中国大陆列为不提供服务的地区",
+        "需要验证发卡地区的居住地址"
+      ],
+      "notes": [
+        "很多推荐帖说 Bybit Card「支持中国护照」，但官方条款不向中国大陆居民提供服务。用境外地址开卡违反条款，账户和资金可能被冻结。"
+      ],
+      "sources": [
+        {
+          "title": "Bybit 帮助中心：服务受限国家",
+          "url": "https://www.bybit.com/en/help-center/article/Service-Restricted-Countries"
+        },
+        {
+          "title": "Bybit 帮助中心：Bybit Card 常见问题（发卡地区、卡种、币种）",
+          "url": "https://www.bybit.com/en/help-center/article/FAQ-Bybit-Card-General-Inquiries"
+        },
+        {
+          "title": "Biteye：Bybit 卡与 Bitget 卡对比（X 上的推荐帖之一）",
+          "url": "https://x.com/BiteyeCN/status/2061338464055115921"
+        }
+      ],
+      "claims": [
+        {
+          "claim": "Bybit Card 支持中国护照开卡，几小时出卡，能绑微信、支付宝",
+          "where": "X 上的 U 卡对比帖",
+          "url": "https://x.com/BiteyeCN/status/2061338464055115921",
+          "verdict": "false",
+          "official": "Bybit 帮助中心的服务受限国家把中国大陆列为不提供服务的地区，卡片也只对指定地区开放。"
+        },
+        {
+          "claim": "现在开 Bybit Card 需要护照加格鲁吉亚地址",
+          "where": "X 上的开卡答疑",
+          "url": "https://x.com/BiteyeCN/status/2009556096848183315",
+          "verdict": "partial",
+          "official": "官方常见问题确实列出格鲁吉亚等发卡地区，并要求验证居住地址；但对中国大陆居民来说，这意味着要提供不真实的境外住址，违反条款。"
+        }
+      ],
+      "image": null,
+      "verified_at": "2026-11-30"
+    },
+    {
+      "slug": "etherfi-cash",
+      "url": "https://usdbee.com/zh/cards/etherfi-cash",
+      "status_label": "需在支持地区居住",
+      "draft": false,
+      "name": "ether.fi Cash 卡",
+      "issuer": "ether.fi",
+      "sponsor": "",
+      "region": "",
+      "type": "crypto",
+      "networks": [
+        "visa"
+      ],
+      "forms": [
+        "virtual",
+        "physical"
+      ],
+      "currencies": [],
+      "status": "unavailable",
+      "status_note": "官方帮助中心的可开卡国家名单里没有中国大陆，官方说明不在名单里就不能开户",
+      "restriction": "residence",
+      "risk": "high",
+      "rating": 0,
+      "summary": "以加密资产作抵押的 Visa 卡，返现高，在 U 卡排行里很常见。官方可开卡国家名单有香港、台湾、新加坡等，没有中国大陆。",
+      "highlights": [
+        "加密资产抵押",
+        "Visa 卡"
+      ],
+      "uses": [
+        {
+          "id": "crypto",
+          "why": "以加密资产作抵押的 Visa 卡。"
+        }
+      ],
+      "issuer_says": null,
+      "community": null,
+      "website": "https://help.ether.fi/en/articles/758780-in-which-countries-is-the-ether-fi-card-available",
+      "kyc": {
+        "mainland_passport": "unknown",
+        "mainland_id": "unknown",
+        "address_proof": "unknown",
+        "remote": "unknown",
+        "duration": "",
+        "note": "官方写明：住在名单所列国家或美国州的用户才能开个人账户和虚拟卡；不在名单里就暂时不能开户，虚拟卡和实体卡都一样。 这里的限制看的是居住地，不是国籍：住在中国大陆的用户不在服务范围内；长期住在支持地区的中国公民能否用中国护照认证，官网未注明。"
+      },
+      "fees": {
+        "open": "",
+        "annual": "",
+        "topup": "",
+        "fx": "",
+        "atm": "",
+        "decline": "",
+        "note": ""
+      },
+      "topup": [],
+      "merchants": {},
+      "pros": [],
+      "cons": [
+        "官方可开卡国家名单里没有中国大陆"
+      ],
+      "notes": [
+        "X 上的 U 卡测评也提到，ether.fi 帮助中心把中国大陆列为不支持地区，卡片可以寄到香港，但需要有香港的身份和住址。"
+      ],
+      "sources": [
+        {
+          "title": "ether.fi 帮助中心：ether.fi 卡在哪些国家可用",
+          "url": "https://help.ether.fi/en/articles/758780-in-which-countries-is-the-ether-fi-card-available"
+        },
+        {
+          "title": "Biteye：U 卡常见问题（X）",
+          "url": "https://x.com/BiteyeCN/status/2063936304069706045"
+        }
+      ],
+      "claims": [
+        {
+          "claim": "ether.fi 不支持中国大陆用户开卡",
+          "where": "X 上的 U 卡问答",
+          "url": "https://x.com/BiteyeCN/status/2063936304069706045",
+          "verdict": "true",
+          "official": "官方可开卡国家名单里没有中国大陆，官方说明住在名单以外地区的用户不能开户。限制看的是居住地：住在中国大陆不能办。"
+        }
+      ],
+      "image": null,
+      "verified_at": "2026-11-30"
+    },
+    {
+      "slug": "gate-card",
+      "url": "https://usdbee.com/zh/cards/gate-card",
+      "status_label": "需在支持地区居住",
+      "draft": false,
+      "name": "Gate Card（Gate.com）",
+      "issuer": "Gate.com",
+      "sponsor": "",
+      "region": "",
+      "type": "crypto",
+      "networks": [
+        "visa",
+        "mastercard"
+      ],
+      "forms": [
+        "virtual",
+        "physical"
+      ],
+      "currencies": [],
+      "status": "unavailable",
+      "status_note": "Gate 用户协议把中国大陆列为限制地区（Restricted Locations），Gate Card 只向非限制地区用户提供",
+      "restriction": "residence",
+      "risk": "high",
+      "rating": 0,
+      "summary": "交易所 Gate.com 发行的 U 卡，费用公开透明。但 Gate 用户协议把中国大陆列为限制地区，卡片只对非限制地区开放。",
+      "highlights": [
+        "费率表公开",
+        "月费和不活跃费免费"
+      ],
+      "uses": [
+        {
+          "id": "crypto",
+          "why": "用加密资产充值，充值费 0.90%，非美元消费 1.50%–1.70%。"
+        }
+      ],
+      "issuer_says": null,
+      "community": [
+        {
+          "outcome": "opened",
+          "region": "mainland",
+          "date": "2026-07-25",
+          "summary": "用户称用大陆地址申请 Gate 卡，一分钟就通过；绑不了支付宝，绑美团可以刷；开卡费 2U，卡里至少要充 10U。注意 Gate 用户协议把中国大陆列为限制地区。",
+          "where": "X 用户 @LeeMmai",
+          "url": "https://x.com/LeeMmai/status/2080864338790043864",
+          "promo": true
+        },
+        {
+          "outcome": "opened",
+          "region": "unknown",
+          "date": "2026-07-26",
+          "summary": "同一帖的回复里，另一位用户称前一天也开了 Gate 卡，支付宝和拼多多都能绑定，还没开始消费。",
+          "where": "X 用户 @LeeMmai 帖子的回复",
+          "url": "https://x.com/LeeMmai/status/2080864338790043864",
+          "promo": true
+        }
+      ],
+      "website": "https://www.gate.com/card",
+      "kyc": {
+        "mainland_passport": "unknown",
+        "mainland_id": "unknown",
+        "address_proof": "unknown",
+        "remote": "unknown",
+        "duration": "官方：虚拟卡申请通常 3–5 分钟审核",
+        "note": "Gate 用户协议第 2.5 条列出的限制地区包括美国、中国大陆、新加坡、加拿大、法国等，且可随时更新。 这里的限制看的是居住地，不是国籍：住在中国大陆的用户不在服务范围内；长期住在支持地区的中国公民能否用中国护照认证，官网未注明。"
+      },
+      "fees": {
+        "open": "虚拟卡：限时免费",
+        "annual": "月费：免费；不活跃费：免费",
+        "topup": "0.90%（首次充值 10 USDT 免手续费）",
+        "fx": "非美元消费：AI 卡 1.50%，Blue 卡 1.70%",
+        "atm": "官网只说发卡机构可能收取 ATM 手续费，金额未注明",
+        "decline": "0.5 USDT/次，每张卡每月前 6 次免收",
+        "note": "撤销交易 1 美元；退款 2%；拒付（chargeback）35 美元。以上为 Blue 卡和 AI 卡费率（官方页面 2026-07-20 更新），实体卡另有费率页。"
+      },
+      "topup": [],
+      "merchants": {},
+      "pros": [
+        "费率表公开、写得清楚"
+      ],
+      "cons": [
+        "官方用户协议把中国大陆列为限制地区"
+      ],
+      "notes": [
+        "官网说即时消费模式支持 USDT、BTC、ETH 和 GT 四种资产，预付卡模式支持更多资产；具体支持哪些链，官网没有列出。",
+        "X 上有用户反馈用内地身份证和内地地址成功开出 Gate Card，并用来订阅 ChatGPT，这和 Gate 用户协议把中国大陆列为限制地区的写法不一致。我们以官方条款为准：即使能开卡，账户也可能在之后的复核中被限制。",
+        "据社区文章介绍，Gate Card 的合作发卡方是 Stanhope Financial UAB（SH Financial），Standard 卡支持 Apple Pay 和 Google Pay。"
+      ],
+      "sources": [
+        {
+          "title": "Gate 用户协议（Restricted Locations，第 2.5 条）",
+          "url": "https://www.gate.com/legal/user-agreement"
+        },
+        {
+          "title": "Gate Card 官网与常见问题",
+          "url": "https://www.gate.com/card"
+        },
+        {
+          "title": "Gate Card 费用与限额（Blue \u0026 AI 卡）",
+          "url": "https://www.gate.com/help/gatecard/gc7/100745"
+        },
+        {
+          "title": "X 用户反馈：用内地地址开出 Gate Card",
+          "url": "https://x.com/LeeMmai/status/2080864338790043864"
+        }
+      ],
+      "claims": [
+        {
+          "claim": "Gate Card 用身份证就能开，是目前大陆用户最好开的卡",
+          "where": "X 上的 U 卡推荐帖",
+          "url": "https://x.com/Suu766/status/2097627622675026053",
+          "verdict": "false",
+          "official": "Gate 用户协议把中国大陆列为限制地区，Gate Card 只向非限制地区用户提供。有用户反馈开卡成功，但账户之后仍可能被限制。"
+        }
+      ],
+      "image": null,
+      "verified_at": "2026-11-30"
+    },
+    {
+      "slug": "plasma-one",
+      "url": "https://usdbee.com/zh/cards/plasma-one",
+      "status_label": "需在支持地区居住",
+      "draft": false,
+      "name": "Plasma One 卡",
+      "issuer": "Plasma",
+      "sponsor": "Rain（Visa 主要会员）",
+      "region": "",
+      "type": "crypto",
+      "networks": [
+        "visa"
+      ],
+      "forms": [
+        "virtual",
+        "physical"
+      ],
+      "currencies": [],
+      "status": "unavailable",
+      "status_note": "服务条款把中国大陆列入「额外限制地区」：平台可自行决定限制或终止该地区用户的访问",
+      "restriction": "residence",
+      "risk": "high",
+      "rating": 0,
+      "summary": "稳定币支付平台 Plasma 推出的 Visa 卡，标准版免费。服务条款把中国大陆列入额外限制地区，平台可以随时限制或终止服务。",
+      "highlights": [
+        "免费虚拟卡",
+        "稳定币充值"
+      ],
+      "uses": [
+        {
+          "id": "crypto",
+          "why": "用 USDT、USDC 等稳定币充值；Standard 会员免费，只有虚拟卡。"
+        }
+      ],
+      "issuer_says": null,
+      "community": null,
+      "website": "https://www.plasma.org/personal",
+      "kyc": {
+        "mainland_passport": "unknown",
+        "mainland_id": "unknown",
+        "address_proof": "unknown",
+        "remote": "unknown",
+        "duration": "",
+        "note": "服务条款第 1.2 节「Additional Restricted Jurisdictions」列出了 China (Mainland)，并说明这份名单可能随时更新。 这里的限制看的是居住地，不是国籍：住在中国大陆的用户不在服务范围内；长期住在支持地区的中国公民能否用中国护照认证，官网未注明。"
+      },
+      "fees": {
+        "open": "",
+        "annual": "Standard 免费（仅虚拟卡）；Premium 每年 600 美元（含实体卡，每月 3,000 美元内外汇 0 费用）；Platinum 每年 2,500 美元（金属卡，外汇不限额 0 费用）",
+        "topup": "存入非美元稳定币会自动换成美元稳定币，并扣除兑换费（金额官网未注明）",
+        "fx": "",
+        "atm": "",
+        "decline": "",
+        "note": "会员费可用美元稳定币支付，或锁定 XPL 代替。"
+      },
+      "topup": [
+        "usdt",
+        "usdc"
+      ],
+      "merchants": {},
+      "pros": [],
+      "cons": [
+        "服务条款把中国大陆列为额外限制地区"
+      ],
+      "notes": [
+        "官网和服务条款对发卡机构的说法不一致：官网写由 Rain 发卡，服务条款写由 Third National（Rain 计划）或 Lead Bank（Stripe Issuing）发卡。"
+      ],
+      "sources": [
+        {
+          "title": "Plasma 服务条款（附录 I 第 1.2 节，额外限制地区）",
+          "url": "https://www.plasma.org/terms-of-service"
+        },
+        {
+          "title": "Plasma One 个人版官网（会员方案与费用）",
+          "url": "https://www.plasma.org/personal"
+        },
+        {
+          "title": "Plasma 会员条款",
+          "url": "https://www.plasma.org/membership-terms"
+        }
+      ],
+      "claims": [
+        {
+          "claim": "Plasma One 是中国大陆可用的 U 卡",
+          "where": "第三方 U 卡比较网站",
+          "url": "https://penchan.co/cards/cn/",
+          "verdict": "false",
+          "official": "Plasma 服务条款把中国大陆列入「额外限制地区」，平台可以随时限制或终止服务。"
+        }
+      ],
+      "image": null,
+      "verified_at": "2026-11-30"
+    },
+    {
+      "slug": "redotpay",
+      "url": "https://usdbee.com/zh/cards/redotpay",
+      "status_label": "需非中国大陆国籍",
+      "draft": false,
+      "name": "RedotPay 卡",
+      "issuer": "RedotPay（香港 Red F. Technology Limited）",
+      "sponsor": "",
+      "region": "香港",
+      "type": "crypto",
+      "networks": [
+        "visa"
+      ],
+      "forms": [
+        "virtual",
+        "physical"
+      ],
+      "currencies": [],
+      "status": "unavailable",
+      "status_note": "官方帮助中心的「不支持的国家/地区」名单包括中国大陆，中国大陆公民无法完成身份认证，也不能使用它的服务",
+      "restriction": "citizenship",
+      "risk": "high",
+      "rating": 0,
+      "summary": "交易量最大的 U 卡之一，经常出现在「大陆可用 U 卡」推荐里。但官方帮助中心写明中国大陆公民无法完成身份认证，不能使用其服务。",
+      "highlights": [
+        "虚拟卡和实体卡",
+        "Visa 卡"
+      ],
+      "uses": [
+        {
+          "id": "crypto",
+          "why": "用加密资产充值消费的 Visa 卡。"
+        }
+      ],
+      "issuer_says": null,
+      "community": null,
+      "website": "https://www.redotpay.com/",
+      "kyc": {
+        "mainland_passport": "no",
+        "mainland_id": "no",
+        "address_proof": "unknown",
+        "remote": "unknown",
+        "duration": "",
+        "note": "官方说明：名单所列国家或地区的公民无法完成身份认证（KYC），也不能使用服务，名单里有 Mainland China。限制看的是国籍，不只是居住地。"
+      },
+      "fees": {
+        "open": "",
+        "annual": "",
+        "topup": "",
+        "fx": "",
+        "atm": "",
+        "decline": "",
+        "note": "官方费用表以图片形式发布在帮助中心，具体金额请到那里查看。"
+      },
+      "topup": [],
+      "merchants": {},
+      "pros": [],
+      "cons": [
+        "官方不接受中国大陆公民"
+      ],
+      "notes": [
+        "不少中文推荐站把 RedotPay 列为中国大陆可用的 U 卡，与官方条款不符。以官方帮助中心为准。"
+      ],
+      "sources": [
+        {
+          "title": "RedotPay 帮助中心：Unsupported Countries/Regions",
+          "url": "https://helpcenter.redotpay.com/en/articles/10339263-unsupported-countries-regions"
+        },
+        {
+          "title": "RedotPay 卡片条款（香港计划，Visa）",
+          "url": "https://www.redotpay.com/en/terms/HK-cards"
+        }
+      ],
+      "claims": [
+        {
+          "claim": "RedotPay 是中国大陆可用 U 卡里的首选",
+          "where": "第三方 U 卡比较网站",
+          "url": "https://penchan.co/cards/cn/",
+          "verdict": "false",
+          "official": "RedotPay 帮助中心的「不支持的国家/地区」名单包含 Mainland China，中国大陆公民无法完成身份认证。"
+        }
+      ],
+      "image": null,
+      "verified_at": "2026-11-30"
+    },
+    {
+      "slug": "wirex-one",
+      "url": "https://usdbee.com/zh/cards/wirex-one",
+      "status_label": "需在支持地区居住",
+      "draft": false,
+      "name": "Wirex One 卡",
+      "issuer": "Wirex",
+      "sponsor": "无（Wirex 是 Visa 和 Mastercard 的主要会员，直接发卡）",
+      "region": "",
+      "type": "crypto",
+      "networks": [
+        "visa",
+        "mastercard"
+      ],
+      "forms": [
+        "virtual",
+        "physical"
+      ],
+      "currencies": [],
+      "status": "unavailable",
+      "status_note": "官方「Wirex One 卡支持国家」名单里没有中国大陆（亚太地区列了香港、澳门、台湾等）",
+      "restriction": "residence",
+      "risk": "high",
+      "rating": 0,
+      "summary": "老牌加密支付公司 Wirex 的卡，有虚拟卡、实体卡和金属卡，按会员等级有每月免费取现额度。官方支持国家列表里没有中国大陆，住在大陆的用户不能申请。",
+      "highlights": [
+        "每月免费取现额度",
+        "Visa 和 Mastercard"
+      ],
+      "uses": [
+        {
+          "id": "crypto",
+          "why": "加密资产消费卡，按会员等级有每月免费取现额度。"
+        }
+      ],
+      "issuer_says": null,
+      "community": null,
+      "website": "https://wirexapp.com/",
+      "kyc": {
+        "mainland_passport": "unknown",
+        "mainland_id": "unknown",
+        "address_proof": "unknown",
+        "remote": "unknown",
+        "duration": "",
+        "note": "官方名单的亚太地区包括澳大利亚、香港、日本、澳门、马来西亚、新西兰、菲律宾、韩国、台湾和泰国，没有中国大陆。 这里的限制看的是居住地，不是国籍：住在中国大陆的用户不在服务范围内；长期住在支持地区的中国公民能否用中国护照认证，官网未注明。"
+      },
+      "fees": {
+        "open": "",
+        "annual": "会员等级 Base、Premium、Elite、Private、Bespoke，价格见官方会员说明",
+        "topup": "",
+        "fx": "官方说汇率费用取决于消费账户和支付币种，没有给出比例",
+        "atm": "每月免费取现额度：Base 100 美元、Premium 250 美元、Elite 750 美元、Private 2,500 美元、Bespoke 不限；超出后收标准手续费，金额官网未注明",
+        "decline": "",
+        "note": ""
+      },
+      "topup": [],
+      "merchants": {},
+      "pros": [],
+      "cons": [
+        "官方支持国家名单里没有中国大陆"
+      ],
+      "notes": [],
+      "sources": [
+        {
+          "title": "Wirex One 卡支持国家",
+          "url": "https://wirexone.freshdesk.com/support/solutions/articles/76000088412-wirex-one-card-supported-countries"
+        },
+        {
+          "title": "Wirex One 卡限额与费用",
+          "url": "https://wirexone.freshdesk.com/support/solutions/articles/76000088413-card-limits-and-fees"
+        },
+        {
+          "title": "Wirex 发卡业务（主要会员资格）",
+          "url": "https://wirexapp.com/products/card-issuing/index.html"
+        }
+      ],
+      "claims": [
+        {
+          "claim": "Wirex One 是中国大陆可用的 U 卡",
+          "where": "第三方 U 卡比较网站",
+          "url": "https://penchan.co/cards/cn/",
+          "verdict": "false",
+          "official": "Wirex One 官方支持国家名单里有香港、澳门、台湾，没有中国大陆。"
+        }
+      ],
+      "image": null,
+      "verified_at": "2026-11-30"
+    }
+  ]
+}

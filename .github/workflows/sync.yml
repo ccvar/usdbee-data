@@ -1,0 +1,49 @@
+name: Sync data from usdbee.com
+
+# Every Monday 10:00 Beijing time: fetch the published card data from the website, rebuild the
+# overview table, and commit only when something changed.
+on:
+  schedule:
+    - cron: "0 2 * * 1"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  sync:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v7
+
+      - name: Fetch data
+        run: |
+          curl -fsSL --retry 3 -A "usdbee-data-sync" https://usdbee.com/data/cards.json -o cards.new.json
+          jq -e '.cards | length > 0' cards.new.json >/dev/null
+          mv cards.new.json data/cards.json
+
+      - name: Build overview table
+        run: |
+          {
+            echo "# 卡片一览"
+            echo
+            echo "数据更新于 $(jq -r .updated data/cards.json)，共 $(jq '.cards|length' data/cards.json) 张。来源：[USDBee](https://usdbee.com)，CC BY 4.0。"
+            echo
+            echo "| 卡片 | 类型 | 状态 | 内地身份证 | 中国护照 | 可在内地申请 | 核对日期 |"
+            echo "|---|---|---|---|---|---|---|"
+            jq -r '
+              def tri: {"yes":"是","no":"否","partial":"视情况","unknown":"官网未注明"}[.] // "官网未注明";
+              def typ: {"hk-bank":"香港银行卡","overseas-bank":"海外银行账户","virtual":"海外虚拟卡","crypto":"U 卡"}[.] // .;
+              .cards[] | "| [\(.name)](\(.url)) | \(.type|typ) | \(.status_label) | \(.kyc.mainland_id|tri) | \(.kyc.mainland_passport|tri) | \(.kyc.remote|tri) | \(.verified_at) |"
+            ' data/cards.json
+          } > CARDS.md
+
+      - name: Commit if changed
+        run: |
+          if git diff --quiet; then echo "No changes."; exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/cards.json CARDS.md
+          git commit -m "Sync data from usdbee.com ($(jq -r .updated data/cards.json))"
+          git push
