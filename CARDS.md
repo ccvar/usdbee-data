@@ -1,6 +1,6 @@
 # 卡片一览
 
-数据更新于 2026-12-06，共 31 张。来源：[USDBee](https://usdbee.com)，CC BY 4.0。
+数据更新于 2026-12-13，共 31 张。来源：[USDBee](https://usdbee.com)，CC BY 4.0。
 
 | 卡片 | 类型 | 状态 | 内地身份证 | 中国护照 | 可在内地申请 | 核对日期 |
 |---|---|---|---|---|---|---|
@@ -8,7 +8,7 @@
 | [杜高斯贝银行 Dukascopy Bank 多币种账户 + 借记卡](https://usdbee.com/zh/cards/dukascopy-bank) | 海外银行账户 | 可申请 | 视情况 | 是 | 是 | 2026-11-30 |
 | [大象银行 EleBank（原天星银行 Airstar）](https://usdbee.com/zh/cards/elebank) | 香港银行卡 | 可申请 | 官网未注明 | 官网未注明 | 否 | 2026-11-30 |
 | [恒生银行（香港）个人账户](https://usdbee.com/zh/cards/hang-seng) | 香港银行卡 | 可申请 | 是 | 官网未注明 | 视情况 | 2026-12-06 |
-| [汇丰 HSBC One 账户 + Mastercard 借记卡](https://usdbee.com/zh/cards/hsbc-one) | 香港银行卡 | 可申请 | 官网未注明 | 官网未注明 | 视情况 | 2026-12-06 |
+| [汇丰 HSBC One 账户 + Mastercard 借记卡](https://usdbee.com/zh/cards/hsbc-one) | 香港银行卡 | 可申请 | 官网未注明 | 官网未注明 | 视情况 | 2026-12-13 |
 | [Velo by East West Bank（华美银行）美国账户 + 借记卡](https://usdbee.com/zh/cards/velo-east-west-bank) | 海外银行账户 | 可申请 | 是 | 是 | 是 | 2026-11-30 |
 | [WeLab Bank（汇立银行）+ Mastercard 扣账卡](https://usdbee.com/zh/cards/welab-bank) | 香港银行卡 | 可申请 | 是 | 官网未注明 | 否 | 2026-11-30 |
 | [众安银行 ZA Bank + ZA Card（Visa 借记卡）](https://usdbee.com/zh/cards/za-bank) | 香港银行卡 | 可申请 | 视情况 | 官网未注明 | 否 | 2026-11-30 |
